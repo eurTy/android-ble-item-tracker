@@ -2,15 +2,23 @@
 
 用 CH592F、CR2016 和板载天线验证安卓近距离查找与响铃。**R0.1 是当前五片试装版**，沿用 36 × 10 × 0.80 mm 双层 PCB。整机目标 38 × 30 mm，含背胶预计厚 3.40 mm。尚未制样，射频、功耗、响度和厚度待实测。
 
-[完整工程包](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/安卓定位贴片_R0.1_嘉立创完整工程.zip) · [五片测试 BOM](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/安卓定位贴片_R0.1_5片测试BOM.xlsx) · [试装与上电指南](hardware/Android-BLE-Tracker-R0.1/R0.1-布线与试装.md) · [独立图纸目录](图纸/)
+[R0.1 完整工程包](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/安卓定位贴片_R0.1_嘉立创完整工程.zip) · [R0.1 五片测试 BOM](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/安卓定位贴片_R0.1_5片测试BOM.xlsx) · [试装与上电指南](hardware/Android-BLE-Tracker-R0.1/R0.1-布线与试装.md) · [独立图纸目录](图纸/)
 
-## 电路原理图
+## R0.2 双层 FPC 候选版
+
+[完整工程包](图纸/R0.2-FPC/R0.2-FPC-完整工程.zip) · [电路原理图](图纸/R0.2-FPC/R0.2-FPC-电路原理图.png) · [PCB 双层布线图](图纸/R0.2-FPC/R0.2-FPC-PCB布线图.png) · [摆件与工艺图](图纸/R0.2-FPC/R0.2-FPC-摆件与工艺图.png) · [A5 实尺寸定位图](图纸/R0.2-FPC/R0.2-FPC-A5定位图.svg)
+
+R0.2 用于粘贴固定，沿用 R0.1 电路和 36 × 10 mm 外形范围，板框斜边改为 45°。背面增加 0.20 mm PI 补强，9 个测试点排成 3 × 3 阵列，横向节距 1.35 mm、纵向节距 1.50 mm。**原 2.54 mm 针床无法直接复用。**
+
+解压后先看 `BLE_R02_FPC/README.md`，配套使用包内的 BOM、探针坐标和制造文件。打样前还需完成嘉立创原生 ERC/DRC、板厂 DFM 及电池焊片尺寸复核，贴合后需实测天线匹配。
+
+## R0.1 电路原理图
 
 [放大查看原理图](图纸/R0.1-电路原理图.png) · [嘉立创原理图源文件](hardware/Android-BLE-Tracker-R0.1/sch/Schematic1/P1.esch2) · [逐脚网表](hardware/Android-BLE-Tracker-R0.1/Tracker-R0.1.net)
 
 [![R0.1 电路原理图，包含供电、主控、时钟、射频、按键、压电驱动和烧录测试点](图纸/R0.1-电路原理图.png)](图纸/R0.1-电路原理图.png)
 
-## PCB 双层布线图
+## R0.1 PCB 双层布线图
 
 [放大查看铜箔](图纸/R0.1-PCB布线图.png) · [嘉立创 PCB 源文件](hardware/Android-BLE-Tracker-R0.1/pcb/PCB1.epcb2) · [带尺寸摆件图](图纸/R0.1-PCB摆件图.png) · [厚度叠层图](图纸/R0.1-厚度叠层图.png) · [钢网与射频细节](图纸/R0.1-局部核对图.png)
 
@@ -28,7 +36,7 @@
 
 这些时间是固件联调目标。仓库目前提供硬件和使用逻辑，尚无可安装的安卓应用或可烧录的固件。
 
-## 打开和试装
+## R0.1 打开和试装
 
 1. 下载完整工程包并解压，保留 `pcb` 和 `sch` 子目录。在嘉立创 EDA 专业版打开 [Android-BLE-Tracker-R0.1.eprj3](hardware/Android-BLE-Tracker-R0.1/Android-BLE-Tracker-R0.1.eprj3)。
 2. 按 [单板 SMT 用料](hardware/Android-BLE-Tracker-R0.1/R0.1-SMT-BOM.csv)、[贴片坐标](hardware/Android-BLE-Tracker-R0.1/R0.1-SMT-14.csv) 和 [Gerber 与钻孔](hardware/Android-BLE-Tracker-R0.1/R0.1-Gerber.zip) 核对装配。每板 14 个顶面贴装位、2 个手焊件。R4 和 C8 必装，C5、C6、C7 首批留空。
@@ -42,6 +50,7 @@
 
 | 版本 | 工程 | 记录 |
 | --- | --- | --- |
+| R0.2 · FPC 候选版 | [图纸与完整工程包](图纸/R0.2-FPC/) | [合并核验](process/2026-12-13-r02-fpc-合并核验.json) |
 | R0.1 · 当前试装版 | [工程目录](hardware/Android-BLE-Tracker-R0.1/) | [布线与装配核验](process/2026-12-12-r01-布线与装配核验.json) |
 | R0 · 历史版 | [原始工程](hardware/Android-BLE-Tracker-R0/) | [原电路审核](process/2026-12-12-r0-电路审核.md) |
 

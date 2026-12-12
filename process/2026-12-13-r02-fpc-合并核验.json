@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-13",
+  "scope": "repository integration and exported file consistency",
+  "repo": "eurTy/android-ble-tracker",
+  "pull_request": 1,
+  "base_sha": "92b820be169bfb677c0228078ab73063a8a791c2",
+  "pr_head_sha": "8463c6610a23ca1e2357d8dddeb87e99500baf41",
+  "merge_sha": "b41da2c6c9e39c1b8cf3b77e49124ef88f33af09",
+  "merged_paths": [
+    "图纸/R0.2-FPC/R0.2-FPC-A5定位图.svg",
+    "图纸/R0.2-FPC/R0.2-FPC-PCB布线图.png",
+    "图纸/R0.2-FPC/R0.2-FPC-完整工程.zip",
+    "图纸/R0.2-FPC/R0.2-FPC-摆件与工艺图.png",
+    "图纸/R0.2-FPC/R0.2-FPC-电路原理图.png",
+    "图纸/README.md"
+  ],
+  "pr_files_unchanged": true,
+  "archive_sha256": "6fee8613a850152c7a56dee52de2111fd7c51bf6caff88d935d5c50277b1216d",
+  "sha256sums_verified": 21,
+  "eda_backup_files_matched": 5,
+  "gerber_archive_members": [
+    "R02.GTL",
+    "R02.GTS",
+    "R02.GTO",
+    "R02.GBL",
+    "R02.GBS",
+    "R02.GBO",
+    "R02.GTP",
+    "R02-Bottom-PI-020mm.gbr",
+    "R02.GKO",
+    "R02-PTH.DRL"
+  ],
+  "identical_png_previews": 3,
+  "a5_svg_identical_after_eol_normalization": true,
+  "netlist_baseline": "R0.1",
+  "nets_with_same_pin_sets": 23,
+  "netlist_pins_matched": 68,
+  "drill_xy_matched": 29,
+  "smt_references_and_placements_matched": 14,
+  "probe_nets_and_positions_matched": 9,
+  "rear_probe_pitch_mm": {
+    "x": 1.35,
+    "y": 1.5
+  },
+  "not_run": [
+    "native ERC/DRC",
+    "manufacturer DFM",
+    "physical assembly and RF tests"
+  ]
+}
