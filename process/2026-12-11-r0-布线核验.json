@@ -1,0 +1,288 @@
+{
+  "source_sha256": "2f8a3255b42c6bd1580f36ee5fb9324be6cd91b9ca6e80b42626cafb50368d46",
+  "schematic_sha256": "02ae3c3282f6dbb28aafc79a07d1abc3ca55a8c9fa570fc5f5919fdc153cfc14",
+  "netlist_sha256": "3b679178633cb2f3c744e69e557eff5cd311331d410c1c8d3649e9472fc430b7",
+  "gerber_sha256": "5d321e07f635deecda9e26e9bcbc14d5b863dc675e64ccb212cec502ecf3bc33",
+  "board_mm": [
+    36,
+    10,
+    0.8
+  ],
+  "layers": 2,
+  "component_count": 28,
+  "pad_count": 75,
+  "net_count": 23,
+  "named_pins": 66,
+  "unconnected_by_design": [
+    "U1-10",
+    "U1-11",
+    "U1-12",
+    "U1-13",
+    "U1-24",
+    "U1-25",
+    "U1-26",
+    "U1-27",
+    "U1-28"
+  ],
+  "schematic_pin_mismatches": 0,
+  "trace_segments": 242,
+  "tracks_by_layer": {
+    "1": 159,
+    "2": 83
+  },
+  "via_count": 23,
+  "via_diam_drill_mm": {
+    "0.610/0.305": 19,
+    "0.540/0.300": 4
+  },
+  "pour_count": 2,
+  "gerber_open_nets": {},
+  "gerber_shorts": [],
+  "rf_bottom_copper_pixels_in_keepout": 0,
+  "rf_top_ground_pixels_in_keepout": 0,
+  "rf_foreign_primitives": [],
+  "antenna_centerline_mm": 27.68,
+  "feed_reference_centerline_mm": 4.584,
+  "feed_centerline_mm": 4.584,
+  "feed_reference_missing_samples": [],
+  "artwork_sampling_mm": 0.01,
+  "roundrect_gerber_apertures": [
+    "0.15X-0.025X0.325X0.025X0.325",
+    "0.15X-0.325X-0.025X-0.325X0.025"
+  ],
+  "fixture": {
+    "TP3": {
+      "x": 7.43,
+      "y": 7.31,
+      "layer": 2
+    },
+    "TP4": {
+      "x": 4.89,
+      "y": 7.31,
+      "layer": 2
+    },
+    "TP5": {
+      "x": 2.35,
+      "y": 7.31,
+      "layer": 2
+    },
+    "TP6": {
+      "x": 7.43,
+      "y": 4.77,
+      "layer": 2
+    },
+    "TP7": {
+      "x": 4.89,
+      "y": 4.77,
+      "layer": 2
+    },
+    "TP8": {
+      "x": 2.35,
+      "y": 4.77,
+      "layer": 2
+    }
+  },
+  "weld_pad_polarity_mm": {
+    "BT1-1": [
+      8.1,
+      4.39
+    ],
+    "BT1-2": [
+      5.1,
+      4.39
+    ]
+  },
+  "assembly_footprint_screen": {
+    "method": "同面异位号按第 48 层本体／接线操作区与焊盘的并集计边距，测试点按圆盘，四个圆角引脚按外接矩形保守计。",
+    "screen_mm": 0.5,
+    "pairs_under_screen": [
+      {
+        "parts": [
+          "C3",
+          "C6"
+        ],
+        "gap_mm": 0.38
+      },
+      {
+        "parts": [
+          "C3",
+          "U1"
+        ],
+        "gap_mm": 0.4
+      },
+      {
+        "parts": [
+          "C4",
+          "U1"
+        ],
+        "gap_mm": 0.4
+      },
+      {
+        "parts": [
+          "U1",
+          "Y2"
+        ],
+        "gap_mm": 0.408
+      },
+      {
+        "parts": [
+          "C1",
+          "Y2"
+        ],
+        "gap_mm": 0.41
+      },
+      {
+        "parts": [
+          "BT1",
+          "TP9"
+        ],
+        "gap_mm": 0.423
+      },
+      {
+        "parts": [
+          "SW1",
+          "TP9"
+        ],
+        "gap_mm": 0.43
+      },
+      {
+        "parts": [
+          "TP1",
+          "TP9"
+        ],
+        "gap_mm": 0.433
+      },
+      {
+        "parts": [
+          "R2",
+          "Y1"
+        ],
+        "gap_mm": 0.433
+      },
+      {
+        "parts": [
+          "BT1",
+          "C1"
+        ],
+        "gap_mm": 0.47
+      },
+      {
+        "parts": [
+          "C4",
+          "Y2"
+        ],
+        "gap_mm": 0.495
+      },
+      {
+        "parts": [
+          "BZ1",
+          "R2"
+        ],
+        "gap_mm": 0.498
+      }
+    ],
+    "minimum_gap_mm": 0.38
+  },
+  "artwork_island_screen": {
+    "top": {
+      "isolated_copper_areas_ge_0_01_mm2": []
+    },
+    "bottom": {
+      "isolated_copper_areas_ge_0_01_mm2": []
+    }
+  },
+  "exported_pth_drills": 23,
+  "exported_pth_coordinates_and_diameters_match": true,
+  "flying_probe_pins_match": 75,
+  "flying_probe_isolated_singletons": {
+    "U1-10": "NET_1",
+    "U1-11": "NET_2",
+    "U1-12": "NET_3",
+    "U1-13": "NET_4",
+    "U1-24": "NET_5",
+    "U1-25": "NET_6",
+    "U1-26": "NET_7",
+    "U1-27": "NET_8",
+    "U1-28": "NET_9"
+  },
+  "stack_thickness_mm": {
+    "5": 0.01,
+    "1": 0.035,
+    "361": 0.71,
+    "2": 0.035,
+    "6": 0.01
+  },
+  "preview_origin_eda_mm": [
+    18,
+    10
+  ],
+  "native_physical_board_thickness_mm": 0.8,
+  "rf_keepout_mm": {
+    "x": [
+      23.5,
+      36
+    ],
+    "y": [
+      0,
+      10
+    ]
+  },
+  "modified_qfn_corner_pads": {
+    "pins": [
+      1,
+      7,
+      8,
+      28
+    ],
+    "width_length_mm": [
+      0.2,
+      0.8
+    ],
+    "corner_radius_mm": 0.075
+  },
+  "reference_area_notes": "馈线路径中心按 0.01 mm 间隔在导出的底层铜箔上取样。实物匹配和阻抗需按板厂叠层及装壳样机测定。",
+  "verification_date_local": "2026-12-11",
+  "native_JLCEDA_Pro": {
+    "client": "嘉立创EDA 专业版 4.1.78",
+    "reopened_from": "hardware/Android-BLE-Tracker-R0/Android-BLE-Tracker-R0.eprj3",
+    "strict": true,
+    "verbose": true,
+    "schematic": {
+      "errors": []
+    },
+    "pcb": {
+      "errors": [],
+      "tracks": 242,
+      "vias": 23,
+      "pours": 2
+    }
+  },
+  "critical_assembly_clearances_mm": {
+    "BT1_to_TP9": 0.423,
+    "R3_to_U1": 0.543
+  },
+  "hardware_validation_pending": [
+    "焊片、压电引线和壳体的实物配合",
+    "含背胶的整机厚度",
+    "烧录、供电、响铃与装壳射频匹配和距离"
+  ],
+  "production_files": {
+    "gerber": "hardware/Android-BLE-Tracker-R0/R0-Gerber.zip",
+    "plated_drills": "Drill_PTH_Through.DRL",
+    "NPTH": "板上没有非金属化钻孔，板框按 GKO 铣边。"
+  },
+  "bottom_fixture_mask_check": {
+    "pads": [
+      "TP3-1",
+      "TP4-1",
+      "TP5-1",
+      "TP6-1",
+      "TP7-1",
+      "TP8-1"
+    ],
+    "all_soldermask_open": true,
+    "all_paste_apertures_absent": true
+  },
+  "minimum_pad_to_board_edge_mm": 0.33,
+  "minimum_pad_to_board_edge_pin": "SW1-2"
+}

@@ -1,0 +1,10 @@
+# 仅保留定位贴片的设计及验证资料。
+/.tracker-app-data/
+/node.*.log
+/outputs/jlc-eda-pcb-test-*/
+~$*
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+__pycache__/

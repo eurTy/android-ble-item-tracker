@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-12",
+  "version": "R0.1",
+  "native": {
+    "client": "嘉立创专业版 4.1.78",
+    "strict_schematic": [],
+    "strict_pcb": [],
+    "ratline": "active",
+    "nets": [
+      "GND",
+      "VBAT",
+      "BAT_RAW",
+      "VSW",
+      "VDCID",
+      "VINTA",
+      "X32KO",
+      "X32KI",
+      "X32MI",
+      "X32MO",
+      "RF_IO",
+      "RF_FEED",
+      "PWM_A",
+      "PWM_B",
+      "PIEZO_B",
+      "PIEZO_A",
+      "KEY_N",
+      "UART1_RX",
+      "UART1_TX",
+      "TCK",
+      "TIO",
+      "BOOT_N",
+      "RESET_N"
+    ],
+    "session_reopened": true
+  },
+  "board_mm": [
+    36,
+    10,
+    0.8
+  ],
+  "layer_count": 2,
+  "unchanged_outline": true,
+  "unchanged_rules": true,
+  "components": 29,
+  "smt_per_board": 14,
+  "hand_per_board": 2,
+  "fitted": {
+    "U1": "VQFN-28_L4.0-W4.0-P0.40-BL-EP2.6",
+    "BT1": "BAT-2P-HAND-SOLDER",
+    "R4": "R0603",
+    "C2": "C0603",
+    "L1": "IND-SMD-0805-LB2012",
+    "C1": "C0603",
+    "C4": "C0402",
+    "C3": "C0402",
+    "Y1": "X2520-YL-2S32000059",
+    "Y2": "JGHC-3215-2P",
+    "R1": "R0402",
+    "SW1": "LCK-TA036H065-2WL",
+    "R2": "R0402",
+    "R3": "R0402",
+    "BZ1": "PIEZO-2P-HAND-SOLDER",
+    "C8": "C0402"
+  },
+  "nets": 23,
+  "pads": 77,
+  "pins_in_netlist": 68,
+  "intended_nc": [
+    "U1-10",
+    "U1-11",
+    "U1-12",
+    "U1-13",
+    "U1-24",
+    "U1-25",
+    "U1-26",
+    "U1-27",
+    "U1-28"
+  ],
+  "tracks": 201,
+  "vias": 23,
+  "pours": 2,
+  "smallest_trace_mm": 0.127,
+  "min_pad_track_via_edge_mm": 0.3058,
+  "min_hole_edge_spacing_mm": 0.4398,
+  "holes_matched": 23,
+  "matched_flying_probe_pads": 77,
+  "matched_placement": 14,
+  "matched_pins": 68,
+  "gerber_physical": {
+    "opens": {},
+    "shorts": [],
+    "plane": {
+      "(0, 2)": [
+        "BT1-2",
+        "C1-2",
+        "C2-2",
+        "C3-2",
+        "C4-2",
+        "C5-2",
+        "C6-2",
+        "C7-2",
+        "R1-2",
+        "SW1-2",
+        "TP2-1",
+        "U1-29",
+        "Y1-2",
+        "Y1-4"
+      ]
+    },
+    "nets": 23
+  },
+  "grid_mm": 0.01,
+  "ep_bottom_gnd_fraction": 1,
+  "ep_ground_vias": 4,
+  "ep_paste_windows": 4,
+  "ep_paste_ratio": 0.6278,
+  "dnp_paste_apertures": 0,
+  "pin_one_mark": true,
+  "solder": {
+    "Top": {
+      "silk_mask_overlap_pixels": 0,
+      "via_centers_exposed": 0
+    },
+    "Bottom": {
+      "silk_mask_overlap_pixels": 0,
+      "via_centers_exposed": 0
+    }
+  },
+  "body_clearances_mm": [
+    [
+      0.36,
+      "C7",
+      "R1"
+    ],
+    [
+      0.37,
+      "C7",
+      "C8"
+    ],
+    [
+      0.3922,
+      "C6",
+      "C8"
+    ],
+    [
+      0.4,
+      "R3",
+      "U1"
+    ],
+    [
+      0.46,
+      "BZ1",
+      "R2"
+    ],
+    [
+      0.46,
+      "BZ1",
+      "R3"
+    ],
+    [
+      0.5,
+      "U1",
+      "Y2"
+    ],
+    [
+      0.51,
+      "C3",
+      "C8"
+    ]
+  ],
+  "decoupling": {
+    "C2": {
+      "pin": 5,
+      "mm": 1.853,
+      "layer": 1,
+      "vias": 0
+    },
+    "C3": {
+      "pin": 20,
+      "mm": 0.937,
+      "layer": 1,
+      "vias": 0
+    },
+    "C4": {
+      "pin": 22,
+      "mm": 1.2,
+      "layer": 1,
+      "vias": 0
+    }
+  },
+  "pwm_to_Y1_3_gap_mm": 0.645,
+  "bottom_feed_ground_samples": 473,
+  "feed_missing": 0,
+  "antenna_underside_copper_pixels": 0,
+  "fixture": [
+    {
+      "ref": "TP1-1",
+      "net": "VBAT",
+      "layer": 1,
+      "x": 1.08,
+      "y": 5.45
+    },
+    {
+      "ref": "TP2-1",
+      "net": "GND",
+      "layer": 2,
+      "x": 1.26,
+      "y": 4.61
+    },
+    {
+      "ref": "TP3-1",
+      "net": "BOOT_N",
+      "layer": 2,
+      "x": 3.8,
+      "y": 4.61
+    },
+    {
+      "ref": "TP4-1",
+      "net": "UART1_RX",
+      "layer": 2,
+      "x": 8.88,
+      "y": 7.15
+    },
+    {
+      "ref": "TP5-1",
+      "net": "UART1_TX",
+      "layer": 2,
+      "x": 6.34,
+      "y": 7.15
+    },
+    {
+      "ref": "TP6-1",
+      "net": "RESET_N",
+      "layer": 2,
+      "x": 6.34,
+      "y": 4.61
+    },
+    {
+      "ref": "TP7-1",
+      "net": "TCK",
+      "layer": 2,
+      "x": 3.8,
+      "y": 7.15
+    },
+    {
+      "ref": "TP8-1",
+      "net": "TIO",
+      "layer": 2,
+      "x": 8.88,
+      "y": 4.61
+    },
+    {
+      "ref": "TP9-1",
+      "net": "BAT_RAW",
+      "layer": 2,
+      "x": 1.26,
+      "y": 7.15
+    }
+  ],
+  "sha256": {
+    "Android-BLE-Tracker-R0.1.eprj3": "a177c23a526f370a3389daa3efc10c5a48fa0ca9dc5c85c7ce5b9166db89eba6",
+    "R0.1-Gerber.zip": "0c4714e52320ec45f2c1b9b4df5fa4aae141cff1723c5d4d2e289b5bf2923641",
+    "R0.1-PCB布线图.png": "214a6f9daf376460010449dd4543f3139b094ad9616b73fdb054b52e199c66f2",
+    "R0.1-PCB摆件图.png": "c659de8724cf45400d3749e6216b71a5b484ef97dd9e8dddaf9735bc80a66bc7",
+    "R0.1-SMT-14.csv": "779774d1e709627b17d2d57c01d4302b48ee833bcf2203968e3794674d473f0b",
+    "R0.1-SMT-BOM.csv": "dd71872132166378746db77eb5ba2a6779e718505236b279a428b1dbc9430ace",
+    "R0.1-厚度叠层图.png": "e820f74326c6a01f8d39054799ac914f25167ed8eb6b3efaa3e2a5cf4be03271",
+    "R0.1-局部核对图.png": "ac7b4a91e70e19576551dd76cfae7eaa6131e80968c032e73dacf5c26ea8d6b8",
+    "R0.1-布线与试装.md": "df14b2b078b0b42be20f7bd4139c2c03006a092fd293fa9eab26632cda34898a",
+    "Tracker-R0.1.net": "696fff45c07871b2ca3af0b819cb204df2162eb8211e5adb8fa637b8af42d4e9",
+    "Tracker-R0.1.png": "3d0024ad15330d96a7686d828c1221b9a04c5938ca665d79a05b5154ce53a9c9",
+    "pcb/PCB1.epcb2": "8a37cc239f71bd7e45ce13d1e490f1002706c8119fe8208112e46f9432532188",
+    "sch/Schematic1/P1.esch2": "0efbe31c6b3bc0906b5909501721b1cd589302aa881897aa42341c6a20d3c3a0",
+    "sch/Schematic1/Schematic1.ecfg": "9579f115f53da5b90864d74f38e209af874f36ba731fff8b8b13526ec620fa7d",
+    "sch/Schematic1/Schematic1.evar": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "final_visible_session": {
+    "project": "Android-BLE-Tracker-R0.1",
+    "client": "嘉立创专业版 4.1.78",
+    "headless": false,
+    "strict_schematic": [],
+    "strict_pcb": [],
+    "ratline": "active",
+    "netlist_identical_to_closed_reopened_project": true,
+    "readback": {
+      "zoom": true,
+      "lines": 201,
+      "vias": 23,
+      "pours": 2
+    },
+    "reopened_stage_pcb": {
+      "n": 0,
+      "err": [],
+      "rat": "active"
+    },
+    "reopened_stage_schematic": []
+  },
+  "extra_gerber_checks": {
+    "mask_windows_top": 68,
+    "mask_windows_bottom": 8,
+    "top_paste_windows": 60,
+    "edge_grid_clearance_mm": [
+      0.33,
+      0.31064449134018135
+    ],
+    "via_nets_checked": 23,
+    "sampled_track_nets": 201,
+    "per_track_sample_count": 11,
+    "isolated_copper_regions": [],
+    "non_45_90_lines": 0,
+    "min_hole_center_spacing_mm": 0.7398,
+    "via_pad_drill_mm": [
+      {
+        "diameter": 0.61,
+        "drill": 0.305,
+        "count": 5
+      },
+      {
+        "diameter": 0.54,
+        "drill": 0.3,
+        "count": 18
+      }
+    ]
+  },
+  "unconnected_named_nets": 0,
+  "unrouted_endpoints": 0,
+  "external_jumpers": 0,
+  "unchanged_R0_hashes": {
+    "Android-BLE-Tracker-R0.eprj3": "fa45e1d93147a159d86af62c50690cc23a3b0bb1e1d1ac6b71c90c0c85410476",
+    "sch/Schematic1/P1.esch2": "02ae3c3282f6dbb28aafc79a07d1abc3ca55a8c9fa570fc5f5919fdc153cfc14",
+    "pcb/PCB1.epcb2": "2f8a3255b42c6bd1580f36ee5fb9324be6cd91b9ca6e80b42626cafb50368d46",
+    "Tracker-R0.net": "3b679178633cb2f3c744e69e557eff5cd311331d410c1c8d3649e9472fc430b7",
+    "R0-Gerber.zip": "5d321e07f635deecda9e26e9bcbc14d5b863dc675e64ccb212cec502ecf3bc33"
+  },
+  "hardware_tested": false,
+  "quote_verified": false,
+  "bom": {
+    "file": "安卓定位贴片_R0.1_5片测试BOM.xlsx",
+    "sha256": "094d1c6a969faec14420beb3bae642fe0793868706bfab75fdd227b9eac692a8",
+    "batch_boards": 5,
+    "smt_total": 70,
+    "hand_total": 10,
+    "dnp": [
+      "C5",
+      "C6",
+      "C7"
+    ],
+    "required_supply_link": "R4",
+    "series_dc_block": "C8",
+    "count_by_reference": {
+      "BT1": 5,
+      "BZ1": 5,
+      "C1": 5,
+      "C2": 5,
+      "C3": 5,
+      "C4": 5,
+      "C8": 5,
+      "L1": 5,
+      "R1": 5,
+      "R2": 5,
+      "R3": 5,
+      "R4": 5,
+      "SW1": 5,
+      "U1": 5,
+      "Y1": 5,
+      "Y2": 5
+    }
+  },
+  "gerber_members": [
+    "Gerber_TopLayer.GTL",
+    "Gerber_BottomLayer.GBL",
+    "Gerber_TopSilkscreenLayer.GTO",
+    "Gerber_BottomSilkscreenLayer.GBO",
+    "Gerber_TopSolderMaskLayer.GTS",
+    "Gerber_BottomSolderMaskLayer.GBS",
+    "Gerber_TopPasteMaskLayer.GTP",
+    "Gerber_BottomPasteMaskLayer.GBP",
+    "Gerber_TopAssemblyLayer.GTA",
+    "Gerber_BottomAssemblyLayer.GBA",
+    "Gerber_BoardOutlineLayer.GKO",
+    "Gerber_DocumentLayer.GDL",
+    "Gerber_DrillDrawingLayer.GDD",
+    "Drill_PTH_Through.DRL",
+    "Drill_PTH_Through_Via.DRL",
+    "FlyingProbeTesting.json",
+    "PCB下单必读.txt"
+  ]
+}

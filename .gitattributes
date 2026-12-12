@@ -1,0 +1,16 @@
+# 保留嘉立创工程、导出文件及核验记录的原始字节。
+/hardware/** -text
+/process/** -text
+/outputs/** -text
+*.png binary
+*.zip binary
+*.xlsx binary
+*.evar -text
+*.epcb2 -text
+*.esch2 -text
+/README.md text eol=lf
+/PROGRESS.md text eol=lf
+/docs/*.md text eol=lf
+/图纸/README.md text eol=lf
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
