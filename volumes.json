@@ -1,5 +1,5 @@
 {
-  "repo": "eurTy/android-ble-tracker",
+  "repo": "eurTy/android-ble-item-tracker",
   "archive": "source.zip",
   "format": "OpenPGP (GnuPG AES256)",
   "plain_sha256": "4a3d1184f849a48261df703bad44aa463857bffc07cca60434dba370a872d81d",
@@ -16,5 +16,6 @@
       "bytes": 835336,
       "sha256": "06784aaaba07ce57ffb9d4f40659417d4d8e2bccd51b2124c0da63aa681b273b"
     }
-  ]
+  ],
+  "key_id": "android-ble-tracker"
 }
