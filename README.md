@@ -2,7 +2,7 @@
 
 用 Android 查找附近的 CH592F 蓝牙贴片，让选中的贴片响铃。
 
-[换机接续](process/RESUME.md) · [项目交接](process/PROJECT_HANDOVER.md) · [加密原件](https://github.com/eurTy/android-ble-item-tracker/tree/migration/encrypted-20261220)
+[换机接续](process/RESUME.md) · [项目交接](process/PROJECT_HANDOVER.md) · [文档撰写与命名规则](CONTRIBUTING.md) · [加密原件](https://github.com/eurTy/android-ble-item-tracker/tree/migration/encrypted-20261220)
 
 | 2026-12-20 交接 | 内容 |
 | --- | --- |
