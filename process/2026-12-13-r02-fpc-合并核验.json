@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "scope": "repository integration and exported file consistency",
-  "repo": "eurTy/android-ble-tracker",
+  "repo": "eurTy/android-ble-item-tracker",
   "pull_request": 1,
   "base_sha": "92b820be169bfb677c0228078ab73063a8a791c2",
   "pr_head_sha": "8463c6610a23ca1e2357d8dddeb87e99500baf41",

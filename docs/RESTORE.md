@@ -3,8 +3,8 @@
 2026-12-20 整理。建议先把整个仓库克隆到独立、可写的短路径。保留 `android/`、`firmware/`、`protocol/`、`outputs/` 和 `process/` 的同级关系。请先在刚克隆的副本执行校验，再用 EDA 或 IDE 打开工程。保存时工具可能会改写工程头、路径或版本字段。
 
 ```powershell
-git clone https://github.com/eurTy/android-ble-tracker.git
-Set-Location android-ble-tracker
+git clone --single-branch --branch main https://github.com/eurTy/android-ble-item-tracker.git
+Set-Location android-ble-item-tracker
 python -B tools/verify_transfer.py
 ```
 

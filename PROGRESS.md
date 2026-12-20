@@ -38,12 +38,12 @@ R0.2 双层 FPC [DFM 复检版](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/安
 
 ## 2026-12-13｜合并 R0.2 双层 FPC 候选方案
 
-- 合并 [PR #1](https://github.com/eurTy/android-ble-tracker/pull/1)，在[项目首页](README.md)与[图纸目录](图纸/README.md)单列 [R0.2 图纸和完整工程包](图纸/R0.2-FPC/)。保留 R0、R0.1 全部工程和五片试装资料。
+- 合并 [PR #1](https://github.com/eurTy/android-ble-item-tracker/pull/1)，在[项目首页](README.md)与[图纸目录](图纸/README.md)单列 [R0.2 图纸和完整工程包](图纸/R0.2-FPC/)。保留 R0、R0.1 全部工程和五片试装资料。
 - 核对了包内清单、工程备份、钻孔及贴装坐标，导出网表与 R0.1 的 23 条网络、68 个联网引脚一致。9 个测试点移至背面 3 × 3 阵列，需另配针床。[合并核验记录](process/2026-12-13-r02-fpc-合并核验.json)
 
 ## 2026-12-12｜GitHub 项目与图纸目录
 
-- 在 [eurTy/android-ble-tracker](https://github.com/eurTy/android-ble-tracker) 建立私有仓库，整理 R0 和 R0.1 工程、用料、制造文件及历史核验记录。
+- 在 [eurTy/android-ble-item-tracker](https://github.com/eurTy/android-ble-item-tracker) 建立私有仓库，整理 R0 和 R0.1 工程、用料、制造文件及历史核验记录。
 - [项目首页](README.md) 分列电路原理图和 PCB 双层布线图。[图纸目录](图纸/README.md) 按版本索引原图和源文件，另附 [首件测试记录表](docs/R0.1-首件测试记录.md)。
 
 ## 2026-12-12｜R0.1 布线、装配与五片用料

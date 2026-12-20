@@ -1,6 +1,19 @@
-# 安卓 BLE 定位贴片
+# 寻贴 · Android 蓝牙防丢贴片
 
-[换机与复现指南](docs/RESTORE.md) · [进展记录](PROGRESS.md) · [项目交接文档](process/PROJECT_HANDOVER.md)
+用 Android 查找附近的 CH592F 蓝牙贴片，让选中的贴片响铃。
+
+[换机接续](process/RESUME.md) · [项目交接](process/PROJECT_HANDOVER.md) · [加密原件](https://github.com/eurTy/android-ble-item-tracker/tree/migration/encrypted-20261220)
+
+| 2026-12-20 交接 | 内容 |
+| --- | --- |
+| 当前版本 | R0.1 是五片硬板试装方案。R0.2 软板已完成在线 DFM 复检，联调应用为 0.2.1-lab。 |
+| 工程入口 | [图纸](图纸/README.md) · [安卓](android/README.md) · [固件协议](protocol/README.md) |
+| 实验与验证 | [换机校验与复现](docs/RESTORE.md) · [五片联调记录](docs/R0.2-五片联调记录.csv) |
+| 下一步 | 先确认板厂工艺和电池尺寸，补板级驱动，再测首件天线、功耗与响铃。 |
+
+## 硬板试装与交付
+
+[进展记录](PROGRESS.md)
 
 用 CH592F、CR2016 和板载天线验证安卓近距离查找与响铃。**R0.1 是当前五片试装版**，沿用 36 × 10 × 0.80 mm 双层 PCB。整机目标 38 × 30 mm，含背胶预计厚 3.40 mm。尚未制样，射频、功耗、响度和厚度待实测。
 
@@ -22,15 +35,15 @@ R0.2 用于粘贴固定，沿用 R0.1 电路和 36 × 10 mm 外形范围，板�
 
 ## R0.1 电路原理图
 
-[放大查看原理图](图纸/R0.1-电路原理图.png) · [嘉立创原理图源文件](hardware/Android-BLE-Tracker-R0.1/sch/Schematic1/P1.esch2) · [逐脚网表](hardware/Android-BLE-Tracker-R0.1/Tracker-R0.1.net)
+[放大查看原理图](hardware/Android-BLE-Tracker-R0.1/Tracker-R0.1.png) · [嘉立创原理图源文件](hardware/Android-BLE-Tracker-R0.1/sch/Schematic1/P1.esch2) · [逐脚网表](hardware/Android-BLE-Tracker-R0.1/Tracker-R0.1.net)
 
-[![R0.1 电路原理图，包含供电、主控、时钟、射频、按键、压电驱动和烧录测试点](图纸/R0.1-电路原理图.png)](图纸/R0.1-电路原理图.png)
+[![R0.1 电路原理图，包含供电、主控、时钟、射频、按键、压电驱动和烧录测试点](hardware/Android-BLE-Tracker-R0.1/Tracker-R0.1.png)](hardware/Android-BLE-Tracker-R0.1/Tracker-R0.1.png)
 
 ## R0.1 PCB 双层布线图
 
-[放大查看铜箔](图纸/R0.1-PCB布线图.png) · [嘉立创 PCB 源文件](hardware/Android-BLE-Tracker-R0.1/pcb/PCB1.epcb2) · [带尺寸摆件图](图纸/R0.1-PCB摆件图.png) · [厚度叠层图](图纸/R0.1-厚度叠层图.png) · [钢网与射频细节](图纸/R0.1-局部核对图.png)
+[放大查看铜箔](hardware/Android-BLE-Tracker-R0.1/R0.1-PCB布线图.png) · [嘉立创 PCB 源文件](hardware/Android-BLE-Tracker-R0.1/pcb/PCB1.epcb2) · [带尺寸摆件图](hardware/Android-BLE-Tracker-R0.1/R0.1-PCB摆件图.png) · [厚度叠层图](hardware/Android-BLE-Tracker-R0.1/R0.1-厚度叠层图.png) · [钢网与射频细节](hardware/Android-BLE-Tracker-R0.1/R0.1-局部核对图.png)
 
-[![R0.1 双层铜箔布线，顶面正视与翻板后的底面](图纸/R0.1-PCB布线图.png)](图纸/R0.1-PCB布线图.png)
+[![R0.1 双层铜箔布线，顶面正视与翻板后的底面](hardware/Android-BLE-Tracker-R0.1/R0.1-PCB布线图.png)](hardware/Android-BLE-Tracker-R0.1/R0.1-PCB布线图.png)
 
 ## 预期使用流程
 

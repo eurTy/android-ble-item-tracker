@@ -8,3 +8,16 @@
 .DS_Store
 Thumbs.db
 __pycache__/
+
+# Local recovery, signing material and generated files
+RECOVERY-KEYS.txt
+*-private.zip
+*.keystore
+*.jks
+local.properties
+*.pyc
+*.swp
+/android/.gradle/
+/android/.kotlin/
+/android/app/build/
+/android/build/
