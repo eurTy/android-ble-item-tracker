@@ -1,0 +1,1164 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+U1
+FOOTPRINT
+VQFN-28_L4.0-W4.0-P0.40-BL-EP2.6
+PARTTYPE
+mcu_U1
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+mcu_U1
+PCB Layer
+Default
+Name
+CH592F
+Designator
+U1
+Symbol
+mcu_U1
+Unique ID
+U1
+Value
+CH592F
+Manufacturer Part
+CH592F
+Manufacturer
+WCH(沁恒)
+Supplier
+LCSC
+Supplier Part
+C39831287
+LCSC Part Name
+RISC-V MCU微控制器集成BLE无线通信
+Supplier Footprint
+QFN-28(4x4)
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CH592F/41555136.html
+Description
+
+
+*
+]
+[
+DESIGNATOR
+BT1
+FOOTPRINT
+BAT-2P-FPC-HAND
+PARTTYPE
+battery_BT1
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+battery_BT1
+PCB Layer
+Default
+Name
+CR2016（带焊片）
+Designator
+BT1
+Symbol
+battery_BT1
+Unique ID
+BT1
+Value
+CR2016（带焊片）
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R4
+FOOTPRINT
+R0603
+PARTTYPE
+resistor_R4
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+resistor_R4
+PCB Layer
+Default
+Name
+0 Ω / 测流隔离
+Designator
+R4
+Symbol
+resistor_R4
+Unique ID
+R4
+Value
+0 Ω / 测流隔离
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C2
+FOOTPRINT
+C0603
+PARTTYPE
+capacitor_C2
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+capacitor_C2
+PCB Layer
+Default
+Name
+2.2 µF
+Designator
+C2
+Symbol
+capacitor_C2
+Unique ID
+C2
+Value
+2.2 µF
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C5
+FOOTPRINT
+C0603-DNP
+PARTTYPE
+capacitor_C5
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+capacitor_C5
+PCB Layer
+Default
+Name
+10–22 µF / DNP
+Designator
+C5
+Symbol
+capacitor_C5
+Unique ID
+C5
+Value
+10–22 µF / DNP
+Description
+
+
+*
+]
+[
+DESIGNATOR
+L1
+FOOTPRINT
+IND-SMD-0805-LB2012
+PARTTYPE
+inductor_L1
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+inductor_L1
+PCB Layer
+Default
+Name
+10 µH
+Designator
+L1
+Symbol
+inductor_L1
+Unique ID
+L1
+Value
+10 µH
+Manufacturer Part
+LB2012T100KR
+Manufacturer
+Taiyo Yuden
+LCSC Part #
+C92906
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C1
+FOOTPRINT
+C0603
+PARTTYPE
+capacitor_C1
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+capacitor_C1
+PCB Layer
+Default
+Name
+4.7 µF
+Designator
+C1
+Symbol
+capacitor_C1
+Unique ID
+C1
+Value
+4.7 µF
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C4
+FOOTPRINT
+C0402
+PARTTYPE
+capacitor_C4
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+capacitor_C4
+PCB Layer
+Default
+Name
+100 nF
+Designator
+C4
+Symbol
+capacitor_C4
+Unique ID
+C4
+Value
+100 nF
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C3
+FOOTPRINT
+C0402
+PARTTYPE
+capacitor_C3
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+capacitor_C3
+PCB Layer
+Default
+Name
+470 nF
+Designator
+C3
+Symbol
+capacitor_C3
+Unique ID
+C3
+Value
+470 nF
+Description
+
+
+*
+]
+[
+DESIGNATOR
+Y1
+FOOTPRINT
+X2520-YL-2S32000059
+PARTTYPE
+crystal_Y1
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+crystal_Y1
+PCB Layer
+Default
+Name
+32 MHz / 12 pF
+Designator
+Y1
+Symbol
+crystal_Y1
+Unique ID
+Y1
+Value
+32 MHz / 12 pF
+Manufacturer Part
+2S32000059
+Manufacturer
+YL
+LCSC Part #
+C431153
+Description
+
+
+*
+]
+[
+DESIGNATOR
+Y2
+FOOTPRINT
+JGHC-3215-2P
+PARTTYPE
+crystal_Y2
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+crystal_Y2
+PCB Layer
+Default
+Name
+32.768 kHz / 12.5 pF
+Designator
+Y2
+Symbol
+crystal_Y2
+Unique ID
+Y2
+Value
+32.768 kHz / 12.5 pF
+Manufacturer Part
+H31003271C2070CY
+Manufacturer
+JGHC
+LCSC Part #
+C5361379
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R1
+FOOTPRINT
+R0402
+PARTTYPE
+resistor_R1
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+resistor_R1
+PCB Layer
+Default
+Name
+0 Ω / 短路臂
+Designator
+R1
+Symbol
+resistor_R1
+Unique ID
+R1
+Value
+0 Ω / 短路臂
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C6
+FOOTPRINT
+C0402
+PARTTYPE
+capacitor_C6
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+capacitor_C6
+PCB Layer
+Default
+Name
+匹配预留 / DNP
+Designator
+C6
+Symbol
+capacitor_C6
+Unique ID
+C6
+Value
+匹配预留 / DNP
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C7
+FOOTPRINT
+C0402
+PARTTYPE
+capacitor_C7
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+capacitor_C7
+PCB Layer
+Default
+Name
+匹配预留 / DNP
+Designator
+C7
+Symbol
+capacitor_C7
+Unique ID
+C7
+Value
+匹配预留 / DNP
+Description
+
+
+*
+]
+[
+DESIGNATOR
+ANT1
+FOOTPRINT
+PCB-ANTENNA-FEED-1P
+PARTTYPE
+antenna_ANT1
+DESCRIPTION
+PCB 印制天线馈电端，辐射体与净空在 PCB 定义。
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+antenna_ANT1
+PCB Layer
+Default
+Name
+2.4 GHz 倒 F 馈点
+Designator
+ANT1
+Symbol
+antenna_ANT1
+Unique ID
+ANT1
+Value
+2.4 GHz 倒 F 馈点
+Description
+PCB 印制天线馈电端，辐射体与净空在 PCB 定义。
+
+*
+]
+[
+DESIGNATOR
+SW1
+FOOTPRINT
+LCK-TA036H065-2WL
+PARTTYPE
+switch_SW1
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+switch_SW1
+PCB Layer
+Default
+Name
+唤醒 / 配对 / 停响
+Designator
+SW1
+Symbol
+switch_SW1
+Unique ID
+SW1
+Value
+唤醒 / 配对 / 停响
+Manufacturer Part
+LCK-TA036H065-2WL
+Manufacturer
+LCKELEC
+LCSC Part #
+C52036984
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R2
+FOOTPRINT
+R0402
+PARTTYPE
+resistor_R2
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+resistor_R2
+PCB Layer
+Default
+Name
+680 Ω
+Designator
+R2
+Symbol
+resistor_R2
+Unique ID
+R2
+Value
+680 Ω
+Description
+
+
+*
+]
+[
+DESIGNATOR
+R3
+FOOTPRINT
+R0402
+PARTTYPE
+resistor_R3
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+resistor_R3
+PCB Layer
+Default
+Name
+680 Ω
+Designator
+R3
+Symbol
+resistor_R3
+Unique ID
+R3
+Value
+680 Ω
+Description
+
+
+*
+]
+[
+DESIGNATOR
+BZ1
+FOOTPRINT
+PIEZO-2P-HAND-SOLDER
+PARTTYPE
+piezo_BZ1
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+piezo_BZ1
+PCB Layer
+Default
+Name
+无源压电片
+Designator
+BZ1
+Symbol
+piezo_BZ1
+Unique ID
+BZ1
+Value
+无源压电片
+Description
+
+
+*
+]
+[
+DESIGNATOR
+TP1
+FOOTPRINT
+TEST-POINT-1P-D0.70
+PARTTYPE
+test_TP1
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+test_TP1
+PCB Layer
+Default
+Name
+test_TP1
+Designator
+TP1
+Symbol
+test_TP1
+Unique ID
+TP1
+Value
+test_TP1
+Description
+
+
+*
+]
+[
+DESIGNATOR
+TP2
+FOOTPRINT
+TEST-POINT-1P-D0.70
+PARTTYPE
+test_TP2
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+test_TP2
+PCB Layer
+Default
+Name
+test_TP2
+Designator
+TP2
+Symbol
+test_TP2
+Unique ID
+TP2
+Value
+test_TP2
+Description
+
+
+*
+]
+[
+DESIGNATOR
+TP3
+FOOTPRINT
+TEST-POINT-1P-D0.70
+PARTTYPE
+test_TP3
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+test_TP3
+PCB Layer
+Default
+Name
+test_TP3
+Designator
+TP3
+Symbol
+test_TP3
+Unique ID
+TP3
+Value
+test_TP3
+Description
+
+
+*
+]
+[
+DESIGNATOR
+TP4
+FOOTPRINT
+TEST-POINT-1P-D0.70
+PARTTYPE
+test_TP4
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+test_TP4
+PCB Layer
+Default
+Name
+test_TP4
+Designator
+TP4
+Symbol
+test_TP4
+Unique ID
+TP4
+Value
+test_TP4
+Description
+
+
+*
+]
+[
+DESIGNATOR
+TP5
+FOOTPRINT
+TEST-POINT-1P-D0.70
+PARTTYPE
+test_TP5
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+test_TP5
+PCB Layer
+Default
+Name
+test_TP5
+Designator
+TP5
+Symbol
+test_TP5
+Unique ID
+TP5
+Value
+test_TP5
+Description
+
+
+*
+]
+[
+DESIGNATOR
+TP6
+FOOTPRINT
+TEST-POINT-1P-D0.70
+PARTTYPE
+test_TP6
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+test_TP6
+PCB Layer
+Default
+Name
+test_TP6
+Designator
+TP6
+Symbol
+test_TP6
+Unique ID
+TP6
+Value
+test_TP6
+Description
+
+
+*
+]
+[
+DESIGNATOR
+TP7
+FOOTPRINT
+TEST-POINT-1P-D0.70
+PARTTYPE
+test_TP7
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+test_TP7
+PCB Layer
+Default
+Name
+test_TP7
+Designator
+TP7
+Symbol
+test_TP7
+Unique ID
+TP7
+Value
+test_TP7
+Description
+
+
+*
+]
+[
+DESIGNATOR
+TP8
+FOOTPRINT
+TEST-POINT-1P-D0.70
+PARTTYPE
+test_TP8
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+test_TP8
+PCB Layer
+Default
+Name
+test_TP8
+Designator
+TP8
+Symbol
+test_TP8
+Unique ID
+TP8
+Value
+test_TP8
+Description
+
+
+*
+]
+[
+DESIGNATOR
+TP9
+FOOTPRINT
+TEST-POINT-1P-D0.70
+PARTTYPE
+test_TP9
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+no
+Convert to PCB
+yes
+Device
+test_TP9
+PCB Layer
+Default
+Name
+test_TP9
+Designator
+TP9
+Symbol
+test_TP9
+Unique ID
+TP9
+Value
+test_TP9
+Description
+
+
+*
+]
+[
+DESIGNATOR
+C8
+FOOTPRINT
+C0402
+PARTTYPE
+capacitor_C8
+DESCRIPTION
+射频串联隔直，0402，首装 22 pF。
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+capacitor_C8
+PCB Layer
+Default
+Name
+22 pF / C0G
+Designator
+C8
+Symbol
+capacitor_C8
+Unique ID
+C8
+Value
+22 pF / C0G
+Description
+射频串联隔直，0402，首装 22 pF。
+
+*
+]
+(
+VBAT 
+U1-5 mcu_U1-VDD33 / VIO33 Passive 
+R4-2 resistor_R4-2 Passive 
+C2-1 capacitor_C2-1 Passive 
+C5-1 capacitor_C5-1 Passive 
+TP1-1 test_TP1-1 Passive 
+)
+(
+VSW 
+U1-4 mcu_U1-VSW Output  
+L1-1 inductor_L1-1 Passive 
+)
+(
+VDCID 
+U1-3 mcu_U1-VDCID Passive 
+U1-22 mcu_U1-VDCIA Passive 
+L1-2 inductor_L1-2 Passive 
+C1-1 capacitor_C1-1 Passive 
+C4-1 capacitor_C4-1 Passive 
+)
+(
+VINTA 
+U1-20 mcu_U1-VINTA Passive 
+C3-1 capacitor_C3-1 Passive 
+)
+(
+GND 
+U1-29 mcu_U1-GND / EP Passive 
+BT1-2 battery_BT1-2 Passive 
+C2-2 capacitor_C2-2 Passive 
+C5-2 capacitor_C5-2 Passive 
+C1-2 capacitor_C1-2 Passive 
+C4-2 capacitor_C4-2 Passive 
+C3-2 capacitor_C3-2 Passive 
+Y1-2 crystal_Y1-2 Passive 
+Y1-4 crystal_Y1-4 Passive 
+R1-2 resistor_R1-2 Passive 
+C6-2 capacitor_C6-2 Passive 
+C7-2 capacitor_C7-2 Passive 
+SW1-2 switch_SW1-2 Passive 
+TP2-1 test_TP2-1 Passive 
+)
+(
+X32MO 
+U1-18 mcu_U1-X32MO Output  
+Y1-3 crystal_Y1-3 Passive 
+)
+(
+X32MI 
+U1-19 mcu_U1-X32MI Input   
+Y1-1 crystal_Y1-1 Passive 
+)
+(
+X32KO 
+U1-1 mcu_U1-PA11 / X32KO Output  
+Y2-1 crystal_Y2-1 Passive 
+)
+(
+X32KI 
+U1-2 mcu_U1-PA10 / X32KI Input   
+Y2-2 crystal_Y2-2 Passive 
+)
+(
+KEY_N 
+U1-23 mcu_U1-PA4 Input   
+SW1-1 switch_SW1-1 Passive 
+)
+(
+RF_IO 
+U1-21 mcu_U1-ANT Passive 
+C6-1 capacitor_C6-1 Passive 
+C8-1 capacitor_C8-1 Passive 
+)
+(
+PWM_A 
+U1-15 mcu_U1-PB4 / PWM7 Output  
+R2-1 resistor_R2-1 Passive 
+)
+(
+PWM_B 
+U1-14 mcu_U1-PB7 / PWM9 Output  
+R3-1 resistor_R3-1 Passive 
+)
+(
+BOOT_N 
+U1-17 mcu_U1-PB22 / BOOT Input   
+TP3-1 test_TP3-1 Passive 
+)
+(
+RESET_N 
+U1-16 mcu_U1-PB23 / RST Input   
+TP6-1 test_TP6-1 Passive 
+)
+(
+UART1_RX 
+U1-6 mcu_U1-PA8 / RXD1 Input   
+TP4-1 test_TP4-1 Passive 
+)
+(
+UART1_TX 
+U1-7 mcu_U1-PA9 / TXD1 Output  
+TP5-1 test_TP5-1 Passive 
+)
+(
+TCK 
+U1-8 mcu_U1-PB15 / TCK Input   
+TP7-1 test_TP7-1 Passive 
+)
+(
+TIO 
+U1-9 mcu_U1-PB14 / TIO Passive 
+TP8-1 test_TP8-1 Passive 
+)
+(
+BAT_RAW 
+BT1-1 battery_BT1-1 Passive 
+R4-1 resistor_R4-1 Passive 
+TP9-1 test_TP9-1 Passive 
+)
+(
+RF_FEED 
+R1-1 resistor_R1-1 Passive 
+C7-1 capacitor_C7-1 Passive 
+ANT1-1 antenna_ANT1-1 Passive 
+C8-2 capacitor_C8-2 Passive 
+)
+(
+PIEZO_A 
+R2-2 resistor_R2-2 Passive 
+BZ1-1 piezo_BZ1-1 Passive 
+)
+(
+PIEZO_B 
+R3-2 resistor_R3-2 Passive 
+BZ1-2 piezo_BZ1-2 Passive 
+)

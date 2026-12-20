@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-13",
+  "client": "嘉立创 EDA 专业版",
+  "bridgeVersion": "4.1.78.34f5b8d9",
+  "project": "Android-BLE-Tracker-R0.2-FPC",
+  "sch": "eda.sch_Drc.check(true,false,true)",
+  "pcb": "eda.pcb_Drc.check(true,false,true)",
+  "before": {
+    "sch": {
+      "d": []
+    },
+    "pcb": {
+      "rat": "active",
+      "d": [
+        {
+          "name": "Clearance Error",
+          "list": [
+            {
+              "name": "Device to Prohibited Region",
+              "list": [
+                {
+                  "visible": true,
+                  "errorType": "Clearance Error",
+                  "errorObjType": "Device to Prohibited Region",
+                  "ruleName": "otherClearance",
+                  "ruleTypeName": "Other Spacing",
+                  "obj1": {
+                    "typeName": "Prohibited Region",
+                    "suffix": ": e0"
+                  },
+                  "obj2": {
+                    "typeName": "Device",
+                    "suffix": ": R1"
+                  },
+                  "layer": "Top Layer",
+                  "explanation": {
+                    "str": "{obj1} and {obj2} overlap",
+                    "param": {
+                      "obj1": "Object 1",
+                      "obj2": "object 2"
+                    },
+                    "errData": {
+                      "globalIndex": "err0",
+                      "position": {
+                        "x": 92.8865748,
+                        "y": 37.765905499999995
+                      },
+                      "name": "otherClearance",
+                      "obj1": "b145d0cade0a4ba2",
+                      "obj1Type": "Prohibited Region",
+                      "obj2": "21852d2db1fd3334",
+                      "obj2Type": "Device",
+                      "minDistance": 0,
+                      "clearance": 0,
+                      "errorType": "Other Spacing",
+                      "isInSameComponent": false,
+                      "layerIds": [
+                        1
+                      ],
+                      "obj1Suffix": ": e0",
+                      "obj2Suffix": ": R1"
+                    }
+                  },
+                  "objs": [
+                    "b145d0cade0a4ba2",
+                    "21852d2db1fd3334"
+                  ],
+                  "globalIndex": "err0",
+                  "pos": {
+                    "x": 92.8865748,
+                    "y": 37.765905499999995
+                  },
+                  "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Device to Prohibited Region"
+                }
+              ],
+              "count": 1,
+              "title": [
+                "Device",
+                "to",
+                "Prohibited Region",
+                "(1)"
+              ],
+              "visible": true
+            }
+          ],
+          "visible": true,
+          "count": 1,
+          "title": [
+            "Clearance Error",
+            "(1)"
+          ]
+        }
+      ],
+      "zoom": true
+    }
+  },
+  "after": {
+    "sch": {
+      "d": []
+    },
+    "pcb": {
+      "rat": "active",
+      "d": [],
+      "zoom": true
+    }
+  },
+  "native_netlist_unchanged": true,
+  "export": "eda.pcb_ManufactureData.getGerberFile, getPickAndPlaceFile (mm)",
+  "strictBooleanMode": "eda.sch_Drc.check(true,false,false) and eda.pcb_Drc.check(true,false,false)",
+  "finalBooleanChecks": {
+    "sch": {
+      "type": 1,
+      "id": "c7e86c757f21a090",
+      "strictPass": true
+    },
+    "pcb": {
+      "type": 3,
+      "id": "12b4979269bc694d",
+      "strictPass": true
+    }
+  }
+}

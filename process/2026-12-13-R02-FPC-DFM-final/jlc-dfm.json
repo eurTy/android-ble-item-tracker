@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-13",
+  "project": "Android-BLE-Tracker-R0.2-FPC",
+  "eda": "4.1.78",
+  "recheck": {
+    "sch": {
+      "d": [],
+      "strictPass": true
+    },
+    "pcb": {
+      "d": [],
+      "strictPass": true,
+      "zoom": true,
+      "rat": "active"
+    }
+  },
+  "name": "R02-FPC-DFM-final-Gerber.zip",
+  "sha256": "637d6e78320a8205896e70ced730338cd72f35ec1ec9004ec11a52149e74ebde",
+  "service": "https://www.jlc-dfm.com/",
+  "task": "R02-DFM-3",
+  "parser": "解析完成!",
+  "analysis": "PCB DFM completed",
+  "order_placed": false,
+  "profile": {
+    "rules": "系统内置规则",
+    "stack": "双层",
+    "shown_thickness_mm": 1.6,
+    "available_thickness_mm": [
+      0.4,
+      0.6,
+      0.8,
+      1,
+      1.2,
+      1.6,
+      2
+    ],
+    "finish": "沉金,黄色,白色",
+    "fpc_stackup_validated": false,
+    "stiffener": "R02-Bottom-PI-020mm.gbr as separate unnamed layer, material not validated",
+    "width_threshold_mil": 4,
+    "note": "UI before and immediately after execution showed 沉金,黄色,白色. Both vendor PDF exports and the reset view show 有铅喷锡,绿色,白色. Only geometric PCB checks are used."
+  },
+  "report": {
+    "size_cm": [
+      3.6,
+      1
+    ],
+    "drills": 29,
+    "hole_min_mm": 0.3,
+    "width_displayed_mm": 0.1,
+    "spacing_displayed_mm": 0.15,
+    "gold_mm2": 54.52,
+    "gold_percent": 16.63,
+    "flyprobe": 60,
+    "solder": 60
+  },
+  "results": [
+    [
+      "项目",
+      "危险",
+      "警告",
+      "良好"
+    ],
+    [
+      "锐角拐线",
+      0,
+      0,
+      0
+    ],
+    [
+      "BGA焊盘",
+      0,
+      0,
+      0
+    ],
+    [
+      "孔落在焊盘上",
+      0,
+      0,
+      0
+    ],
+    [
+      "走线距板边",
+      0,
+      0,
+      0
+    ],
+    [
+      "走线间距",
+      0,
+      0,
+      21
+    ],
+    [
+      "同网络走线间距",
+      0,
+      0,
+      0
+    ],
+    [
+      "线距铜皮",
+      0,
+      0,
+      63
+    ],
+    [
+      "裸线头",
+      0,
+      1,
+      0
+    ],
+    [
+      "线宽",
+      0,
+      76,
+      15
+    ],
+    [
+      "mark点",
+      0,
+      0,
+      0
+    ],
+    [
+      "焊盘距外型线",
+      0,
+      0,
+      10
+    ],
+    [
+      "盘到线",
+      0,
+      0,
+      63
+    ],
+    [
+      "焊盘距焊盘",
+      0,
+      0,
+      54
+    ],
+    [
+      "盘到铜皮",
+      0,
+      0,
+      61
+    ],
+    [
+      "PTH孔到线",
+      0,
+      0,
+      11
+    ],
+    [
+      "焊盘孔环",
+      0,
+      0,
+      0
+    ],
+    [
+      "插件焊盘距贴片焊盘",
+      0,
+      0,
+      0
+    ],
+    [
+      "VIA孔到焊盘",
+      0,
+      0,
+      0
+    ],
+    [
+      "阻焊桥",
+      0,
+      0,
+      0
+    ],
+    [
+      "开窗露线",
+      0,
+      0,
+      49
+    ],
+    [
+      "碎线填充",
+      0,
+      0,
+      0
+    ],
+    [
+      "焊盘负开窗",
+      0,
+      0,
+      0
+    ],
+    [
+      "丝印距焊盘",
+      0,
+      0,
+      2
+    ],
+    [
+      "丝印距孔",
+      0,
+      0,
+      0
+    ],
+    [
+      "丝印线条宽度",
+      0,
+      0,
+      0
+    ],
+    [
+      "不同网络盲埋孔间距",
+      0,
+      0,
+      0
+    ],
+    [
+      "丢失PTH孔",
+      0,
+      0,
+      0
+    ],
+    [
+      "不同层盲埋孔近孔",
+      0,
+      0,
+      0
+    ],
+    [
+      "PTH孔间距",
+      0,
+      0,
+      0
+    ],
+    [
+      "Pth无Pad",
+      0,
+      0,
+      0
+    ],
+    [
+      "短槽检测",
+      0,
+      0,
+      0
+    ],
+    [
+      "测量槽宽",
+      0,
+      0,
+      0
+    ],
+    [
+      "过孔与插件孔的间距",
+      0,
+      0,
+      0
+    ],
+    [
+      "Via无Pad",
+      0,
+      0,
+      0
+    ],
+    [
+      "无连接过孔",
+      0,
+      0,
+      0
+    ]
+  ],
+  "totals": [
+    0,
+    77,
+    349
+  ],
+  "width_red": {
+    "GTL": 0,
+    "GBL": 0
+  },
+  "readback": "Read 35 PCB categories directly from the completed task. Compared totals with the vendor PDF. No SMT DFM.",
+  "width_warning": {
+    "GTL": 42,
+    "GBL": 34
+  },
+  "width_warning_apertures_mil": [
+    4.01575,
+    4.33071,
+    4.52756,
+    4.92126
+  ],
+  "bare_end": "R02.GTL r16.9291; RF_FEED at (35.23,7.55) mm, intentional antenna end",
+  "pdf": {
+    "local_file": "JLC-DFM-PCB-geometry-only.pdf",
+    "sha256": "83fc034b6db957118e091d57247958ee9d53956f9b7dc008267b285ce5325574",
+    "generated": "2026-12-13 15:39:01",
+    "finish_printed": "有铅喷锡,绿色,白色",
+    "second_export": "2026-12-13 15:41:17",
+    "second_export_sha256": "859c9dfea7acf9c26b2695b98534abcb4dc9a0a58ad96f075e8c2ec1cc665bd3",
+    "table_matches": true
+  }
+}

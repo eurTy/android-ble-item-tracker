@@ -1,0 +1,115 @@
+{
+  "intentional_open_end_mm": [
+    [
+      "RF_FEED",
+      [
+        35.23,
+        7.55
+      ]
+    ]
+  ],
+  "unexpected_endpoints": 0,
+  "stack_copper_um": 12,
+  "source_changes_vs_pr": {
+    "moves_mm": {
+      "C1": [
+        -0.105,
+        0.0
+      ],
+      "C2": [
+        -0.12,
+        -0.107
+      ],
+      "C4": [
+        -0.15,
+        0.0
+      ],
+      "C7": [
+        -0.14,
+        0.052
+      ],
+      "L1": [
+        -0.1,
+        0.038
+      ],
+      "R1": [
+        -0.14,
+        0.0
+      ],
+      "SW1": [
+        0.0,
+        0.09
+      ],
+      "Y2": [
+        -0.055,
+        0.0
+      ]
+    },
+    "moved_vias": 15
+  },
+  "GTL": {
+    "silk_to_hole_wall_mm": 0.280681,
+    "opening_to_unrelated_trace_mm": 0.154,
+    "min_web_between_artwork_openings_mm": 0.3051,
+    "line_segment_count": {
+      "0.132": 3,
+      "0.102": 44,
+      "0.19": 3,
+      "0.13": 22,
+      "0.205": 3,
+      "0.11": 3,
+      "0.2": 7,
+      "0.18": 8,
+      "0.15": 2,
+      "0.115": 2,
+      "0.22": 8,
+      "0.125": 6,
+      "0.46": 1,
+      "0.43": 18,
+      "0.16": 2,
+      "0.25": 1,
+      "0.24": 1
+    }
+  },
+  "GBL": {
+    "silk_to_hole_wall_mm": 1.0,
+    "opening_to_unrelated_trace_mm": 0.249,
+    "min_web_between_artwork_openings_mm": 0.45,
+    "line_segment_count": {
+      "0.2": 5,
+      "0.18": 3,
+      "0.102": 37
+    }
+  },
+  "forward_only_copper_estimate": {
+    "path": [
+      "BT1.1 to R4.1",
+      "R4.2 to U1.5"
+    ],
+    "segments_mm_squares": [
+      [
+        5.303239961127846,
+        24.105637085427592
+      ],
+      [
+        11.535978060476525,
+        92.4221198791715
+      ]
+    ],
+    "Cu_resistivity_assumed_ohm_m": 1.724e-08,
+    "nominal_ohm": 0.167412,
+    "assumed_test_mA": 30,
+    "drop_mV": 5.022346,
+    "loss_mW": 0.15067,
+    "drop_mV_at_80pct_width": 6.277933
+  },
+  "GTS_conversion": {
+    "before_elements": 85,
+    "after_elements": 31,
+    "before_openings": 31,
+    "after_openings": 31,
+    "symmetric_difference_mm2": 0.00013040537178974252,
+    "boundary_hausdorff_mm": 3.2783862917371884e-05
+  },
+  "process_confirmed_by_fpc_cam": false
+}

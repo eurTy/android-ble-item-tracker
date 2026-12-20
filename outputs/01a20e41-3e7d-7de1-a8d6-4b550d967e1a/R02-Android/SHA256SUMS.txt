@@ -1,0 +1,2 @@
+706e5f77b24f030a288403a9db06378fb769535cb130c9c8a5de9d70d60bd35d  R02-Android-Lab.zip
+6ffef52abb2ff404ecd7d08451df0fc723670c2eaadc4bd9b9359f2a4070c75f  R02-Finder-0.2.1-debug.apk

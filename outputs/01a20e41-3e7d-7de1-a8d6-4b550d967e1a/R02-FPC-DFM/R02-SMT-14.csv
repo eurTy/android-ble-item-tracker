@@ -1,0 +1,15 @@
+﻿Designator,Device,Footprint,Mid X,Mid Y,Ref X,Ref Y,Pad X,Pad Y,Pins,Layer,Rotation,SMD,Comment,Value,Type,Supplier,Datasheet
+C1,capacitor_C1,C0603,8.2900mm,8.1900mm,8.2900mm,8.1900mm,8.2900mm,7.4900mm,2,T,90,Yes,4.7 µF,4.7 µF,,,
+C2,capacitor_C2,C0603,11.4800mm,4.5230mm,11.4800mm,4.5230mm,12.1800mm,4.5230mm,2,T,180,Yes,2.2 µF,2.2 µF,,,
+C3,capacitor_C3,C0402,19.7800mm,6.5000mm,19.7800mm,6.5000mm,19.3599mm,6.5000mm,2,T,0,Yes,470 nF,470 nF,,,
+C4,capacitor_C4,C0402,16.7800mm,8.9950mm,16.7800mm,8.9950mm,17.2001mm,8.9950mm,2,T,180,Yes,100 nF,100 nF,,,
+L1,inductor_L1,IND-SMD-0805-LB2012,10.7000mm,6.2550mm,10.7000mm,6.2550mm,11.7000mm,6.2550mm,2,T,180,Yes,10 µH,10 µH,,,
+R1,resistor_R1,R0402,22.6350mm,9.2200mm,22.6350mm,9.2200mm,23.0678mm,9.2200mm,2,T,180,Yes,0 Ω / 短路臂,0 Ω / 短路臂,,,
+R2,resistor_R2,R0402,22.9400mm,1.8328mm,22.9400mm,1.8328mm,22.9400mm,2.2656mm,2,T,270,Yes,680 Ω,680 Ω,,,
+R3,resistor_R3,R0402,16.9400mm,1.4000mm,16.9400mm,1.4000mm,16.5072mm,1.4000mm,2,T,0,Yes,680 Ω,680 Ω,,,
+R4,resistor_R4,R0603,5.3600mm,7.5400mm,5.3600mm,7.5400mm,5.3600mm,6.7866mm,2,T,90,Yes,0 Ω / 测流隔离,0 Ω / 测流隔离,,,
+SW1,switch_SW1,LCK-TA036H065-2WL,2.4050mm,8.6400mm,2.4050mm,8.6400mm,4.1300mm,8.6400mm,2,T,180,Yes,唤醒 / 配对 / 停响,唤醒 / 配对 / 停响,,,
+U1,mcu_U1,VQFN-28_L4.0-W4.0-P0.40-BL-EP2.6,16.1500mm,5.7000mm,16.1500mm,5.7000mm,14.1500mm,6.8999mm,29,T,270,Yes,CH592F,CH592F,,LCSC,https://item.szlcsc.com/datasheet/CH592F/41555136.html
+Y1,crystal_Y1,X2520-YL-2S32000059,22.1700mm,4.7000mm,22.1700mm,4.7000mm,21.3950mm,5.6250mm,4,T,270,Yes,32 MHz / 12 pF,32 MHz / 12 pF,,,
+Y2,crystal_Y2,JGHC-3215-2P,12.1050mm,8.4050mm,12.1050mm,8.4050mm,13.3550mm,8.4050mm,2,T,180,Yes,32.768 kHz / 12.5 pF,32.768 kHz / 12.5 pF,,,
+C8,capacitor_C8,C0402,20.0950mm,7.5500mm,20.0950mm,7.5500mm,19.6749mm,7.5500mm,2,T,0,Yes,22 pF / C0G,22 pF / C0G,,,

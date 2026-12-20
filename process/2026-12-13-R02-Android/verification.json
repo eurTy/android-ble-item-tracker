@@ -1,0 +1,76 @@
+{
+  "date_local": "2026-12-13",
+  "scope": "R0.2 FPC 安卓联调版，模拟器与主机验证，无实板数据",
+  "input_netlist": {
+    "file": "outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-FPC-DFM-final/Tracker-R0.2.net",
+    "sha256": "de3c496a4c9aaafe27fb57defa63253b2de2d0e8fd9bd96b63135a53fccee132"
+  },
+  "apk": {
+    "file": "outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-Android/R02-Finder-0.2.1-debug.apk",
+    "sha256": "6ffef52abb2ff404ecd7d08451df0fc723670c2eaadc4bd9b9359f2a4070c75f",
+    "bytes": 23186970,
+    "application_id": "cn.eurt.finder.lab",
+    "version": "0.2.1-lab",
+    "debug": true,
+    "apksigner_v2": true,
+    "signers": 1,
+    "min_api": 31,
+    "target_api": 36,
+    "runtime_permissions": [
+      "BLUETOOTH_SCAN (neverForLocation)",
+      "BLUETOOTH_CONNECT",
+      "CAMERA (optional)"
+    ],
+    "internet_permission": false,
+    "gps_permission": false
+  },
+  "gradle": {
+    "version": "8.13",
+    "tasks": [
+      ":app:testDebugUnitTest",
+      ":app:assembleDebug",
+      ":app:assembleDebugAndroidTest"
+    ],
+    "result": "BUILD SUCCESSFUL",
+    "junit_report": "ProtocolTest.xml",
+    "suite": "cn.eurt.finder.ProtocolTest",
+    "count": 5,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "instrumentation": {
+    "platform": "Android 16, API 36, x86_64 AVD",
+    "runner": "cn.eurt.finder.lab.test/cn.eurt.finder.LabTests",
+    "test_target": "真实 Activity 与应用状态，程序调用，合成二维码位图。无真实扫描器、相机或无线链路。",
+    "result": "PASS: launch, add, QR bitmap decode, invalid card, keystore HMAC, pending/seen/remove, signal, start/stop, low battery, offline 10s, no demo records",
+    "code": -1,
+    "screenshots": [
+      "outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-Android/previews/add.png",
+      "outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-Android/previews/Flow.png",
+      "outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-Android/previews/home.png",
+      "outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-Android/previews/near.png",
+      "outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-Android/previews/ring.png"
+    ]
+  },
+  "c_host": {
+    "command": "python -B firmware/r02/run_tests.py",
+    "result": "PASS 6 shared frames + pairing window, bad card, length, timeout, duplicate, button, cutoff, reset and offline timer across wrap",
+    "note": "桌面 GCC，HMAC 为预计算已知答案测试替身，不代表硬件密码库验证。"
+  },
+  "wch_gatt": {
+    "sdk_header": "CH59xBLE_LIB.h V1.40",
+    "source": "https://github.com/openwch/ch592/blob/main/EVT/EXAM/BLE/LIB/CH59xBLE_LIB.h",
+    "local_header_sha256": "d68ca40d977cd8b96e80de6a583ee475c59b5f04bacaf72f73abfa5c54ea5f45",
+    "command": "gcc -std=c99 -Wall -Wextra -Werror -fsyntax-only -I <BLE/LIB> firmware/r02/wch_service.c firmware/r02/tag.c",
+    "exit": 0,
+    "note": "只验证 C 声明和语法，未链接沁恒库或生成 MCU 烧录文件。"
+  },
+  "pending": [
+    "CH592F 目标工程、HAL、广播与连接事件集成、固件烧录",
+    "BLE 空中通信与 Android 12/13+ 手机兼容",
+    "实物扫码、反找手机提示音、权限撤销与恢复",
+    "五片隔离、按键、停响、低电标定、响度、实物信号及电流",
+    "链路保护、设备地址隐私与独立安全评估"
+  ]
+}

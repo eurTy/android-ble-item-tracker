@@ -1,0 +1,9 @@
+{
+  "file": "安卓定位贴片_R0.2-FPC_DFM复检版.zip",
+  "sha256": "90023b3a8ff698885eccaaf70e233715acdfa409fb4c1d619d15f05387aca7f0",
+  "gerber": "637d6e78320a8205896e70ced730338cd72f35ec1ec9004ec11a52149e74ebde",
+  "source_unchanged": "6fee8613a850152c7a56dee52de2111fd7c51bf6caff88d935d5c50277b1216d",
+  "online_DFM": "R02-DFM-3, 0 danger, 77 warnings, 349 good. PCB geometry only. FPC CAM pending.",
+  "order_placed": false,
+  "original_sha256": "233c6ed907ed48108b5785bd2e937987a038ba88e52bae177fb9e9b825bdc84a"
+}

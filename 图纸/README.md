@@ -16,10 +16,10 @@
 
 沿用 R0.1 的 CH592F 电路和 36 × 10 mm 外接尺寸。板框斜边改为 45°，与底层调试线平行。背面预留一片 0.20 mm PI 补强，9 个测试点集中在背面 3 × 3 阵列。旧版 2.54 mm 探针夹具无法直接复用。
 
-[电路原理图](R0.2-FPC/R0.2-FPC-电路原理图.png) · [双层布线图](R0.2-FPC/R0.2-FPC-PCB布线图.png) · [摆件、补强与钢网](R0.2-FPC/R0.2-FPC-摆件与工艺图.png) · [A5 实尺寸定位图](R0.2-FPC/R0.2-FPC-A5定位图.svg)
+[复检版原理图](../outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-FPC-DFM-final/03-Schematic.png) · [双层布线与开窗](../outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-FPC-DFM-final/01-Copper.png) · [贴装与背面 PI](../outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-FPC-DFM-final/02-Assembly.png) · [A5 实尺寸定位图](../outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-FPC-DFM-final/04-Fit-check-A5.svg)
 
-[下载 R0.2 FPC 完整工程包](R0.2-FPC/R0.2-FPC-完整工程.zip)，含嘉立创 EDA 专业版工程、Gerber、钻孔、补强、BOM、贴装和探针坐标及核验记录。解压后先阅读包内的 README.md。
+[复检版完整工程](../outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/安卓定位贴片_R0.2-FPC_DFM复检版.zip) · [嘉立创源工程](../hardware/R0.2-DFM-final/Android-BLE-Tracker-R0.2-FPC/Android-BLE-Tracker-R0.2-FPC.eprj3) · [检查结果与试装说明](../outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-FPC-DFM-final/README.md) · [软板工艺确认单](../outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-FPC-DFM-final/CAM-confirmation.md)
 
-已在本地核对网表与导出铜层的连通性，尚未完成嘉立创 EDA 原生检查、板厂审单及实物测试。打样前请确认 U1 通窗和过孔至开窗的计距口径，装配后在实际粘贴面上复测天线匹配。
+复检版已完成嘉立创 ERC、DRC 和在线 PCB DFM。软板叠层、补强与通窗仍需 CAM 确认。合并时的[原始图纸](R0.2-FPC/)和[原始工程包](R0.2-FPC/R0.2-FPC-完整工程.zip)仅供对照。
 
 [返回项目首页](../README.md)

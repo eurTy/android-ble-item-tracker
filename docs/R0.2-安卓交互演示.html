@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>贴片找物 · R0.2 安卓交互演示</title>
+<style>
+:root{color-scheme:light dark;--bg:#f0f4ee;--surface:#fcfdfa;--sub:#eef3ed;--ink:#142b27;--dim:#475e57;--line:#cad8d0;--tone:#006654;--on:#fff;--pale:#c0f2df;--accent:#103e33;--alert:#884014;--warm:#ffead5;--case:#233b35;--shadow:#143e301a;--tag:#165542;--leather:#d1864a;--fold:#ac592d;--shine:#ffd6a4}
+@media(prefers-color-scheme:dark){:root{--bg:#101a17;--surface:#172420;--sub:#20332c;--ink:#ebf4ef;--dim:#b5cbbf;--line:#3e564e;--tone:#81dabc;--on:#04392e;--pale:#174f42;--accent:#c6f7e2;--alert:#ffbc87;--warm:#50341c;--case:#425750;--shadow:#0003;--tag:#228567}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,"Microsoft YaHei","PingFang SC",sans-serif}button,input{font:inherit;color:inherit}button{min-height:48px;border:0;border-radius:999px;cursor:pointer;background:transparent;font-weight:600;line-height:1.4;padding:10px 16px;transition:background .18s,transform .18s}button:hover{background:var(--sub)}button:active{transform:scale(.98)}button:focus-visible,input:focus-visible{outline:3px solid var(--tone);outline-offset:3px}button:disabled{opacity:.6;cursor:default}h1,h2,h3,p{margin:0}h1{font-size:clamp(1.65rem,3vw,2.45rem);line-height:1.3;letter-spacing:-.03em}h2{font-size:1.72rem;line-height:1.32;overflow-wrap:anywhere}h3{font-size:1rem}p{color:var(--dim)}.brand,.right,.top,.line,.hbox{display:flex;align-items:center;gap:12px}.brand,.top,.line{justify-content:space-between}.brand{max-width:1050px;margin:auto;padding:24px 28px;border-bottom:1px solid var(--line);font-size:.88rem}.logo{display:flex;align-items:center;gap:10px;font-weight:750}.logo svg{width:31px;height:31px}.version{font:600 .8rem/1.6 system-ui;letter-spacing:.05em;color:var(--dim)}main{max-width:1010px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,385px);gap:clamp(38px,8vw,110px);padding:32px 36px 30px;align-items:center}.kicker{color:var(--tone);font-size:.86rem;letter-spacing:.12em;font-weight:700;margin-bottom:12px}.intro{margin:13px 0 24px;max-width:28em}.steps{display:grid;gap:4px}.steps button{border-radius:17px;padding:14px 15px;display:grid;grid-template-columns:31px 1fr 17px;align-items:center;gap:13px;text-align:left}.steps button[aria-current=true]{background:var(--surface);box-shadow:0 4px 13px var(--shadow)}.steps i{border:1px solid var(--line);border-radius:50%;width:31px;height:31px;display:grid;place-items:center;font:600 .8rem system-ui;color:var(--dim)}.steps button[aria-current=true] i{background:var(--tone);color:var(--on);border-color:var(--tone)}.steps small{display:block;font-size:.81rem;color:var(--dim);margin-top:5px;font-weight:400}.arrow{font-size:1.45rem;font-weight:400;color:var(--tone)}.guide{border-top:1px solid var(--line);margin-top:24px;padding-top:18px}.guide p{font-size:.88rem;line-height:1.7;margin-top:5px}.phone{position:relative;background:var(--surface);box-shadow:0 22px 54px var(--shadow);border:7px solid var(--case);border-radius:42px;padding:14px 22px 25px;min-height:626px;display:flex;flex-direction:column}.phone:after{content:"";position:absolute;width:99px;height:4px;border-radius:2px;background:var(--ink);left:50%;bottom:10px;transform:translateX(-50%)}.status{display:flex;justify-content:space-between;align-items:center;font:650 .78rem system-ui;padding:0 6px 5px}.status svg{width:51px;height:15px}.top{min-height:52px;font-size:.92rem}.top .back{padding:0 9px;min-width:48px;margin-left:-12px;font-size:1.45rem;text-align:left}.top strong{flex:1}.pill{font-size:.78rem;background:var(--pale);color:var(--accent);padding:5px 10px;border-radius:18px;font-weight:600}.pill.low,.warning{background:var(--warm);color:var(--alert)}#screen{display:flex;flex-direction:column;flex:1;min-height:0}.body{display:flex;flex:1;flex-direction:column;justify-content:center;text-align:center;padding:8px 0 16px;gap:8px}.body p{font-size:.92rem;line-height:1.65}.body h2:focus{outline:0}.body h2{font-weight:700}.graphic{display:flex;align-items:center;justify-content:center;margin:0 auto;width:100%;max-width:260px;color:var(--tone)}.graphic svg{display:block;width:100%;max-height:226px;overflow:visible}.actions{display:grid;gap:7px}.actions button{width:100%;font-size:1rem}.actions .main{color:var(--on);background:var(--tone);min-height:54px;display:flex;align-items:center;justify-content:center;gap:9px}.actions .main:hover{opacity:.90}.actions .soft{background:var(--sub);color:var(--tone)}.actions .link{font-size:.86rem;color:var(--tone)}.actions svg{width:22px;height:22px}.hint{font-size:.83rem;color:var(--dim);margin-top:8px}.info{padding:13px;background:var(--sub);border-radius:16px;text-align:left;font-size:.88rem;margin-top:8px}.info div{display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap}.info strong{color:var(--tone)}.info p{margin:4px 0;font-size:.86rem}.stepper{background:var(--sub);border-radius:18px;padding:6px;display:flex;gap:3px;margin:4px 0}.stepper button{padding:4px 9px;flex:1;border-radius:14px;font-size:.88rem}.stepper button[aria-pressed=true]{background:var(--pale);color:var(--accent)}.bar{height:6px;background:var(--line);border-radius:5px;overflow:hidden;margin:8px 0}.bar span{display:block;height:100%;background:var(--tone)}.item{background:var(--sub);border-radius:22px;text-align:left;display:grid;grid-template-columns:48px 1fr 14px;gap:12px;padding:16px;align-items:center;margin:8px 0}.item b{overflow-wrap:anywhere}.item small{display:block;color:var(--dim);font-weight:400}.item svg{width:48px;height:48px}.body input{width:100%;padding:15px;border:1px solid var(--line);border-radius:14px;background:var(--surface);margin-top:9px}.body label{text-align:left;margin:14px 0}.note{margin:12px auto 0;text-align:center;font-size:.78rem;line-height:1.6;color:var(--dim)}.symbol{background:var(--pale);color:var(--accent);border-radius:50%;width:98px;height:98px;margin:15px auto;display:grid;place-items:center}.symbol svg{width:52px;height:52px}.time{font-size:2.35rem;font-weight:700;font-variant-numeric:tabular-nums;color:var(--tone)}.softtext{font-size:.83rem;color:var(--dim);font-weight:500}.pulse{transform-box:fill-box;transform-origin:center;animation:beat 1.5s infinite ease-in-out}@keyframes beat{50%{opacity:.25;transform:scale(1.06)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:760px){main{max-width:475px;display:flex;flex-direction:column;gap:16px;padding:16px}main>section{width:100%}.brand{padding:14px 18px}.guide,.kicker,.intro,.steps small,.steps .arrow,.steps i{display:none}h1{font-size:1.37rem;margin:0 0 12px}.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.steps button{display:block;padding:6px 9px;text-align:center;font-size:.87rem;border:1px solid var(--line)}.steps button[aria-current=true]{color:var(--accent);background:var(--pale);box-shadow:none}.phone{min-height:555px;border-width:4px;padding:13px 20px 24px;border-radius:32px}.graphic svg{max-height:178px}.note{margin-bottom:20px}.top{min-height:48px}}
+</style>
+</head><body>
+<header class="brand"><span class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="0" y="0" width="32" height="32" rx="10" fill="var(--tone)"/><circle cx="13" cy="19" r="4" fill="var(--on)"/><path d="M12 10a10 10 0 0 1 10 10M12 6a14 14 0 0 1 14 14" fill="none" stroke="var(--on)" stroke-width="2.2" stroke-linecap="round"/></svg>贴片找物</span><span class="version">ANDROID · R0.2</span></header>
+<main>
+<section>
+<div class="kicker">蓝牙找物  /  交互演示</div>
+<h1>钱包落在哪儿了？</h1>
+<p class="intro">打开手机，选中钱包。边走边看蓝牙信号，听到响铃就能顺着声音找。点下面的场景，试试不同情况。</p>
+<nav class="steps" aria-label="切换演示场景">
+<button data-act="first"><i>1</i><span>首次添加<small>唤醒贴片，扫描内卡，给物品取名</small></span><span class="arrow">›</span></button>
+<button data-act="near"><i>2</i><span>附近查找<small>模拟信号变化，试试响铃和停响</small></span><span class="arrow">›</span></button>
+<button data-act="far"><i>3</i><span>暂未发现<small>看看手机还记得什么，回到附近重试</small></span><span class="arrow">›</span></button>
+<button data-act="manage"><i>4</i><span>低电与换机<small>查看电量，了解换机和转让流程</small></span><span class="arrow">›</span></button>
+</nav>
+<div class="guide"><h3 id="guideTitle"></h3><p id="guideText"></p></div>
+</section>
+<section><div class="phone" aria-label="安卓手机交互示意">
+<div class="status" aria-hidden="true"><span id="clock"></span><svg viewBox="0 0 51 15"><path fill="currentColor" d="M1 13 13 2v11ZM16 5Q23-1 30 5l-7 8Z"/><rect x="34" y="3" width="14" height="10" rx="2" stroke="currentColor" fill="none"/><rect x="36" y="5" width="9" height="6" rx="1" fill="currentColor"/><path d="M50 6v4" stroke="currentColor" stroke-width="2"/></svg></div>
+<div id="screen"></div></div>
+<p class="note">离线交互原型 · 蓝牙、扫码和声音均为模拟<br>按键时长为设计目标，点击即可模拟长按。</p>
+</section></main>
+<script>
+'use strict';
+const $=s=>document.getElementById(s);
+const paths={
+bell:'<path d="M18 8a6 6 0 0 0-12 0c0 6-3 6-3 9h18c0-3-3-3-3-9ZM10 21h4M2 8a10 10 0 0 1 2-5m18 5a10 10 0 0 0-2-5"/>',
+stop:'<rect x="5" y="5" width="14" height="14" rx="3" fill="currentColor"/>',
+bt:'<path d="M6 6l11 11-5 5V2l5 5L6 18"/>',
+qr:'<path d="M3 8V3h5m8 0h5v5M3 16v5h5m8 0h5v-5M7 7h3v3H7Zm7 0h3v3h-3Zm-7 7h3v3H7Zm7 0v3h3m0-3h.1"/>',
+check:'<path d="m4 12 5 5L20 6"/>',time:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/>',
+low:'<rect x="3" y="6" width="17" height="12" rx="2"/><path d="M23 10v4M7 10v4"/>',
+reset:'<path d="M3 4v6h6M3.4 10a9 9 0 1 1 1 7M12 7v5l3 2"/>',
+plus:'<path d="M12 4v16M4 12h16"/>'
+};
+function icon(name){return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+paths[name]+'</svg>'}
+function sym(n){return '<div class="symbol">'+icon(n)+'</div>'}
+function wallet(bars=2,ring=false){
+let circles=[44,66,88].map((r,i)=>'<circle '+(ring?'class="pulse"':'')+' cx="120" cy="99" r="'+r+'" stroke="'+(bars>i?'var(--tone)':'var(--line)')+'" stroke-width="'+(bars>i?2.4:1.4)+'" opacity="'+(bars>i?.78-i*.18:.63)+'" fill="none" '+(bars===0?'stroke-dasharray="4 6"':'')+'/>').join('');
+return '<svg aria-hidden="true" viewBox="0 0 240 198">'+circles+'<g transform="translate(62 56) rotate(-8 58 43)"><rect x="1" y="6" width="110" height="74" rx="14" fill="var(--fold)"/><rect x="11" y="9" width="92" height="40" rx="6" fill="var(--shine)"/><rect x="23" y="0" width="76" height="45" rx="5" fill="var(--tag)"/><path d="M31 7h34" stroke="var(--pale)" stroke-width="2.5" stroke-linecap="round"/><rect y="16" width="112" height="68" rx="12" fill="var(--leather)"/><rect x="5" y="21" width="102" height="58" rx="8" stroke="var(--shine)" stroke-dasharray="3 3" fill="none"/><path d="M114 38H87a12 12 0 0 0 0 24h27q4 0 4-4V42q0-4-4-4" fill="var(--fold)"/><circle cx="89" cy="50" r="4" fill="var(--shine)"/><rect x="17" y="33" width="39" height="30" rx="8" fill="#f8fbf6"/><circle cx="28" cy="43" r="4.5" fill="#bedfd2"/><path d="M41 43q6 3 0 6m4-10q10 7 0 14" stroke="#386858" stroke-width="1.7" fill="none" stroke-linecap="round"/></g></svg>'
+}
+let scene='near',stage='near',item='钱包',bars=2,last=Date.now(),until=0,tick=0,wait=0,online=true,low=false,fail=false;
+const label=['','弱','中','强'];
+const fmt=t=>new Date(t).toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const guides={
+ first:['一片一张配对卡','初次使用先把贴片放到手机旁边。绑定、试响成功后再贴到物品上，保留包装内卡，换机时还要用。'],
+ near:['跟着变化走','信号增强时沿当前方向继续走。隔墙、遮挡和手机朝向都会影响信号，界面只显示趋势。'],
+ far:['只保留发现时间','在前台扫描约 10 秒仍未找到，手机会显示上次收到蓝牙广播的时间。贴片没有 GPS，也不接入众包网络。'],
+ manage:['一个实体按键','未绑定时长按约 2 秒配对。响铃中短按停止。换机前确认内卡还在，再长按约 8 秒清除旧绑定。']
+};
+const btn=(a,l,c='main',ic='')=>'<button data-act="'+a+'" class="'+c+'">'+(ic?icon(ic):'')+l+'</button>';
+function page(title,heading,sub,picture,actions,extra='',back='',badge=''){
+ $('screen').innerHTML='<div class="top">'+(back?'<button data-act="'+back+'" class="back" aria-label="返回">←</button>':'')+'<strong>'+title+'</strong>'+badge+'</div><div class="body">'+picture+'<h2 id="focus" tabindex="-1">'+heading+'</h2><p>'+sub+'</p>'+extra+'</div><div class="actions">'+actions+'</div>';
+ $('focus').focus({preventScroll:true});
+}
+function select(n){
+ scene=n;
+ document.querySelectorAll('.steps button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.act===n)));
+ $('guideTitle').textContent=guides[n][0];$('guideText').textContent=guides[n][1];
+}
+function timer(secs,next,deadline=Date.now()+secs*1000){
+ until=deadline;
+ const update=()=>{const rem=Math.max(0,Math.ceil((until-Date.now())/1000));if($('rem'))$('rem').textContent=rem;if($('progress'))$('progress').style.width=(rem/secs*100)+'%';if(!rem){clearInterval(tick);go(next)}};
+ tick=setInterval(update,200);update()
+}
+const progress='<div class="bar"><span id="progress"></span></div>';
+const number='<div class="time"><span id="rem"></span> <span class="softtext">秒</span></div>';
+const art=()=>'<div class="graphic">'+wallet(bars,stage==='ring')+'</div>';
+const badge=()=>'<span class="pill '+(low?'low':'')+'">'+(low?'低电量':'电量正常')+'</span>';
+function go(a){
+ clearTimeout(wait);clearInterval(tick);
+ const name=esc(item);
+ if(['first','near','far','manage'].includes(a)){select(a);online=true;fail=false;low=a==='manage';if(a==='far'){last=Math.max(new Date().setHours(0,0,0,0),Date.now()-17*60000)}if(a==='near')bars=2}
+ stage=a;
+ if(a==='first'){
+  bars=0;online=true;
+  page('我的物品','添加第一张贴片','把未绑定的贴片放到手机旁边。长按贴片上的按键约 2 秒。',art(),btn('awake','模拟长按 2 秒')+btn('near','跳到附近查找演示','link'));
+ }else if(['awake','access','denied','qr','badqr','resetDone'].includes(a)){
+  if(a==='awake'||a==='resetDone')until=Date.now()+60000;if(a==='resetDone'){select('first');item='新物品';last=0}
+  const t='<div class="hint">配对窗口还剩 <b id="rem"></b> 秒</div>'+progress;
+  if(a==='awake'||a==='resetDone')page('首次添加',a==='awake'?'贴片已唤醒':'旧绑定已清除',a==='awake'?'请在 60 秒内添加贴片，超时会自动休眠。':'旧手机已失去控制权限。在新手机上用原配对卡重新绑定。',sym(a==='awake'?'bt':'check'),btn('access','添加贴片','main','plus')+btn('expired','模拟配对超时','link'),t);
+  if(a==='access'||a==='denied')page('添加贴片',a==='access'?'允许查找附近设备':'暂时无法扫描','打开蓝牙，允许使用「附近设备」，手机才能发现并连接贴片。',sym('bt'),btn('qr',a==='access'?'模拟允许':'模拟开启权限')+btn(a==='access'?'denied':'first',a==='access'?'暂不允许':'稍后添加','link'),t);
+  if(a==='qr'||a==='badqr')page('添加贴片',a==='badqr'?'配对码不匹配':'扫描包装内卡','请使用这张贴片随附的独立二维码。请勿丢弃或公开配对卡。',sym('qr'),btn('named','模拟扫码成功')+btn('badqr','模拟配对码错误','link'),t,'access');
+  timer(60,'expired',until)
+ }else if(a==='expired'){
+  page('添加贴片','配对已超时','这张贴片已回到省电状态。长按约 2 秒，再试一次。',sym('time'),btn('awake','模拟重新唤醒'));
+ }else if(a==='named'){
+  page('添加贴片','绑定成功','贴片短鸣一声。给它取一个容易认出的名字。',sym('check'),btn('save','完成并试找'),'<label>物品名称<input id="name" value="'+name+'" maxlength="14" autocomplete="off" placeholder="例如钱包"><span id="err" role="alert" class="softtext"></span></label>');
+ }else if(a==='list'){
+  const view='<button class="item" data-act="'+(online?'find':'scan')+'" >'+wallet(0)+'<span><b>'+name+'</b><small>'+(low?'低电量':'已绑定')+' · '+(last?'最后发现 '+fmt(last):'暂无记录')+'</small></span><span class="arrow">›</span></button>';
+  page('我的物品','选一件物品','点物品名称进入附近查找。', '',btn('first','添加贴片','soft','plus')+btn('manage','低电与换机演示','link'),view)
+ }else if(a==='find'||a==='near'||a==='stopped'||a==='auto'||a==='found'){
+  select('near');last=Date.now();online=true;if(!bars)bars=1;
+  const note=a==='stopped'?'已停止响铃':a==='auto'?'贴片已自动停响':a==='found'?'重新发现贴片':bars===1?'慢慢走动，看看信号会不会变强。':bars===2?'换个位置，观察信号变化。':'在周围找一找，也可以让贴片响铃。';
+  const ctl='<div class="stepper" role="group" aria-label="模拟蓝牙信号">'+[1,2,3].map(i=>'<button aria-pressed="'+(bars===i)+'" data-act="s'+i+'">'+label[i]+'</button>').join('')+'</div><span class="softtext">切换模拟信号 · 只表示相对强弱</span>';
+  page(name,'信号'+label[bars],note,art(),btn('connect','响铃','main','bell')+btn('scan','模拟走出范围','link'),ctl,'list',badge())
+ }else if(a==='connect'){
+  page(name,'正在连接','正在验证绑定信息，等待贴片确认发声。',sym('bt'),btn('find','取消','soft'));wait=setTimeout(()=>go(fail?'failed':'ring'),850)
+ }else if(a==='ring'||a==='loss'){
+  const drop=a==='loss';if(!drop){until=Date.now()+10000;last=Date.now()}
+  page(name,drop?'连接已断开':'响铃中',drop?'手机暂时无法停响。贴片仍会按原定时间停响。':'已收到贴片确认。可以在手机上停止，也能短按实体键。',sym('bell'),(drop?'':btn('stopped','停止响铃','main','stop'))+btn(drop?'farDone':'stopped','模拟短按贴片停响','soft')+(drop?'':btn('loss','模拟响铃中断连','link')),number+progress);
+  timer(10,drop?'farDone':'auto',until);
+ }else if(a==='scan'){
+  page(name,'正在查找','前台扫描约 10 秒。请让蓝牙保持开启。',sym('bt'),btn('found','模拟回到附近')+btn('miss','跳到超时结果','link'),number+progress,'list');timer(10,'miss')
+ }else if(['far','miss','farDone','empty','retry'].includes(a)){
+  if(a==='empty')last=0;select('far');online=false;
+  const hint=a==='farDone'?'断连后，贴片已停响。':'本次扫描未收到贴片广播。';
+  page(name,'附近暂未发现',hint+' 回想最后使用物品的地方，到附近后再试。',sym('time'),btn('rescan','回到附近，重新查找')+btn('scan','仍在范围外，再扫一次','soft')+btn(last?'empty':'far',last?'模拟本机从未发现':'查看有记录的情况','link'),'<div class="info"><div>本机最后发现<strong>'+(last?fmt(last):'暂无记录')+'</strong></div><p>只记录时间，没有位置或路线。</p></div>','list')
+ }else if(a==='rescan'){
+  page(name,'重新扫描中','正在查找这张贴片的广播。',sym('bt'),btn('miss','取消','soft'));wait=setTimeout(()=>{bars=1;go('found')},850)
+ }else if(a==='manage'){
+  page('设备管理',name,'连接后检测到低电量。首版电池固定封装，电量耗尽时更换贴片。',sym('low'),btn('reset','换手机或转让')+btn('trylow','模拟电压不足，尝试响铃','soft')+btn('find','返回附近查找','link'),'<div class="info"><div>最近读取的电量<strong>低电量</strong></div><p>首版显示正常或低电量。</p></div>','','')
+ }else if(a==='failed'){
+  fail=false;page(name,'未能启动响铃','贴片报告电压不足。本次未响铃，请准备更换贴片。',sym('low'),btn('manage','查看设备信息')+btn('find','回到附近查找','soft'))
+ }else if(a==='reset'){
+  page('换机与转让','先找到配对卡','持有贴片并长按约 8 秒会清除旧绑定。换机要用原码重新添加，转让时把内卡一起交给新物主。',sym('reset'),btn('resetDone','模拟长按 8 秒')+btn('manage','取消','soft'),'<div class="info">重置后，原手机将无法再控制这张贴片。</div>','manage')
+ }
+}
+function action(a){
+ if(a==='save'){const n=$('name').value.trim();if(!n){$('err').textContent='请填写物品名称';$('name').focus();return}item=n;last=Date.now();bars=2;online=true;select('near');go('list');return}
+ if(/^s[123]$/.test(a)){bars=Number(a[1]);go('find');document.querySelector('[data-act="'+a+'"]').focus({preventScroll:true});return}
+ if(a==='trylow'){fail=true;go('connect');return}
+ go(a)
+}
+document.addEventListener('click',e=>{const btn=e.target.closest('[data-act]');if(btn)action(btn.dataset.act)});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='name')action('save')});
+$('clock').textContent=fmt(Date.now());setInterval(()=>$('clock').textContent=fmt(Date.now()),15000);
+go('near');
+</script>
+</body></html>

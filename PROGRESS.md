@@ -4,7 +4,37 @@
 
 R0.1 原理图、双层布线和 5 片测试 BOM 已完成。PCB 沿用 36 × 10 × 0.80 mm 阶梯外形，整机目标 38 × 30 mm，含背胶厚度估算 3.40 mm。尚未制样。首件先用底面针床限流供电，确认 R4 后电压、烧录、PA4 唤醒、蓝牙和响铃，再测装壳后的频偏、匹配、功耗及实际厚度。首件通过后再装其余 4 片。
 
-R0.2 双层 FPC 为粘贴固定候选版，打样前待完成原生 ERC/DRC、板厂 DFM 和电池焊片尺寸核对。试装夹具按版本分开。
+R0.2 双层 FPC [DFM 复检版](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/安卓定位贴片_R0.2-FPC_DFM复检版.zip) 已通过嘉立创原生 ERC、DRC，在线 PCB DFM 危险 0、警告 77。尚待板厂确认 0.11 mm 软板叠层、背面 PI 与 U1 通窗。按[工艺确认单](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-FPC-DFM-final/CAM-confirmation.md)核对后再评估打样。电池焊片、首件供电和贴合后的射频性能待实测。未下单。
+
+安卓查找已有[联调 APK](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-Android/R02-Finder-0.2.1-debug.apk)、[CH592F 协议与接口](protocol/README.md)及[离线交互演示](docs/R0.2-安卓交互演示.html)。CH592F 板级驱动、可烧录固件与真机验证待完成。
+
+## 2026-12-20｜换机归档与复验
+
+- [换机与复现指南](docs/RESTORE.md)列出了硬板、软板三轮检查、安卓联调与固件入口。11 月的 R1 探索另存至[历史目录](process/2026-11-28-R1/)，未覆盖当前方案。
+- 独立副本通过离线构建和 5 项 JVM 测试。C 主机测试改用 MSVC 2022 复验通过。[交付校验脚本](tools/verify_transfer.py)核对了三轮硬件数据和安卓联调包。原 ERC、DRC、在线 DFM 与模拟器记录沿用原实验结果，尚无实板数据。
+
+## 2026-12-13｜R0.2 安卓与 CH592F 联调
+
+- 以 DFM 复检版网表核对 PA4 按键、PB4/PB7 差分压电、天线和供电。保留五片方案与现有 PCB。[联动方案](docs/R0.2-安卓联动方案.md) · [完整联调包](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-Android/R02-Android-Lab.zip) · [构建步骤](android/README.md)
+- Android 16 模拟器已验证启动、合成二维码解码、Keystore、模拟响铃与断开计时。5 项 JVM 用例和 6 组共用协议帧测试通过。C 适配器通过沁恒 V1.40 头文件语法检查。[验证记录](process/2026-12-13-R02-Android/verification.json)
+- 下一步在 CH592F 工程接入时钟、按键、压电、ADC、密钥与存储以及蓝牙事件。先用 01 号板测添加、重启、查找、响铃与失联停响，再扩展到其他四片。[五片联调记录](docs/R0.2-五片联调记录.csv)全部待测。
+
+## 2026-12-13｜R0.2 安卓找物交互演示
+
+- 按[五片测试 BOM 中的使用逻辑](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/安卓定位贴片_R0.1_5片测试BOM.xlsx)演示首次添加、附近查找、超时、低电与换机。[操作说明](README.md#预期使用流程)
+- 在浏览器中检查了配对码错误、拒绝权限后重试、断连自动停响、无记录及重新发现、低电无法响铃、重置与重新配对入口。检查过 390 像素宽的显示。蓝牙、扫码和发声均为模拟。
+
+## 2026-12-13｜R0.2 三轮嘉立创 PCB DFM
+
+- 在[独立工程](hardware/R0.2-DFM-final/Android-BLE-Tracker-R0.2-FPC/Android-BLE-Tracker-R0.2-FPC.eprj3)调整线宽、调试线与地铜间距、R2 入口和电池极性丝印，合并顶层覆盖膜的重叠开窗。三轮危险项为 72、1、0。最终 76 条线宽提示与 1 处开路天线末端保留。[首检](process/2026-12-13-R02-FPC/jlc-dfm.json) · [第二轮](process/2026-12-13-R02-FPC-DFM/jlc-dfm.json) · [第三轮](process/2026-12-13-R02-FPC-DFM-final/jlc-dfm.json) · [35 项对照](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-FPC-DFM-final/R02-DFM-comparison.csv)
+- CLI 严格 ERC、DRC 均为 0。原生网表未变，10 个制板文件回读无开路、短路或孤铜。[原生记录](process/2026-12-13-R02-FPC-DFM-final/eda-before-after.json) · [文件回读](process/2026-12-13-R02-FPC-DFM-final/gerber-readback.json) · [复检与五片试制资料](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-FPC-DFM-final/README.md)
+- [板厂原始报告](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-FPC-DFM-final/JLC-DFM-PCB-geometry-only.pdf)的封面工艺与执行时的页面选择不同，两次导出一致。仅采信 PCB 几何结果，尚无专用 FPC CAM 确认或 SMT DFM。
+
+## 2026-12-13｜R0.2 原生检查和制板文件修正
+
+- 在[嘉立创专业版工程](hardware/Android-BLE-Tracker-R0.2-FPC/Android-BLE-Tracker-R0.2-FPC.eprj3)中修正 R1 与天线禁放区重叠，调整 U1 角脚及接地线、供电走线和过孔。严格检查由 ERC 0、DRC 1 变为双 0。[前后记录](process/2026-12-13-R02-FPC/eda-before-after.json)
+- 从新导出的 10 个制板文件回读 23 个网络和 29 个镀通孔，无断路、短路或孤立铜区。铜环到开窗最小 0.210 mm。[回读结果](process/2026-12-13-R02-FPC/gerber-readback.json) · [检查报告与五片试装资料](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-FPC-checked/README.md)
+- [首轮制板包](outputs/01a20e41-3e7d-7de1-a8d6-4b550d967e1a/R02-FPC-checked/R02-FPC-Gerber.zip)作为首检底稿保留。登录后的首次板厂任务为 R02-DFM-1，后续复检结果见上方记录。
 
 ## 2026-12-13｜合并 R0.2 双层 FPC 候选方案
 

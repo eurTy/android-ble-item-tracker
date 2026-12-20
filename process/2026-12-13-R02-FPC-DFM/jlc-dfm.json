@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-13",
+  "project": "Android-BLE-Tracker-R0.2-FPC",
+  "eda": "4.1.78",
+  "recheck": {
+    "sch": {
+      "d": [],
+      "strictPass": true
+    },
+    "pcb": {
+      "d": [],
+      "strictPass": true,
+      "zoom": true,
+      "rat": "active"
+    }
+  },
+  "name": "R02-FPC-DFM-Gerber.zip",
+  "sha256": "a90930dbdb1f30ddf323b33334a4875bd9c24ff50197d4399ddf26bd9582b629",
+  "service": "https://www.jlc-dfm.com/",
+  "task": "R02-DFM-2",
+  "parser": "解析完成!",
+  "analysis": "PCB DFM completed",
+  "order_placed": false,
+  "profile": {
+    "rules": "系统内置规则",
+    "stack": "双层",
+    "shown_thickness_mm": 1.6,
+    "available_thickness_mm": [
+      0.4,
+      0.6,
+      0.8,
+      1,
+      1.2,
+      1.6,
+      2
+    ],
+    "finish": "沉金,黄色,白色",
+    "fpc_stackup_validated": false,
+    "stiffener": "R02-Bottom-PI-020mm.gbr as separate unnamed layer, material not validated",
+    "width_threshold_mil": 4
+  },
+  "report": {
+    "size_cm": [
+      3.6,
+      1
+    ],
+    "drills": 29,
+    "hole_min_mm": 0.3,
+    "width_displayed_mm": 0.1,
+    "spacing_displayed_mm": 0.15,
+    "gold_mm2": 54.5,
+    "gold_percent": 16.62,
+    "flyprobe": 60,
+    "solder": 60
+  },
+  "results": [
+    [
+      "项目",
+      "危险",
+      "警告",
+      "良好"
+    ],
+    [
+      "锐角拐线",
+      0,
+      0,
+      0
+    ],
+    [
+      "BGA焊盘",
+      0,
+      0,
+      0
+    ],
+    [
+      "孔落在焊盘上",
+      0,
+      0,
+      0
+    ],
+    [
+      "走线距板边",
+      0,
+      0,
+      0
+    ],
+    [
+      "走线间距",
+      0,
+      0,
+      21
+    ],
+    [
+      "同网络走线间距",
+      0,
+      0,
+      0
+    ],
+    [
+      "线距铜皮",
+      0,
+      0,
+      63
+    ],
+    [
+      "裸线头",
+      0,
+      1,
+      0
+    ],
+    [
+      "线宽",
+      0,
+      84,
+      7
+    ],
+    [
+      "mark点",
+      0,
+      0,
+      0
+    ],
+    [
+      "焊盘距外型线",
+      0,
+      0,
+      10
+    ],
+    [
+      "盘到线",
+      0,
+      0,
+      63
+    ],
+    [
+      "焊盘距焊盘",
+      0,
+      0,
+      54
+    ],
+    [
+      "盘到铜皮",
+      0,
+      0,
+      62
+    ],
+    [
+      "PTH孔到线",
+      0,
+      0,
+      11
+    ],
+    [
+      "焊盘孔环",
+      0,
+      0,
+      0
+    ],
+    [
+      "插件焊盘距贴片焊盘",
+      0,
+      0,
+      0
+    ],
+    [
+      "VIA孔到焊盘",
+      0,
+      0,
+      0
+    ],
+    [
+      "阻焊桥",
+      0,
+      0,
+      0
+    ],
+    [
+      "开窗露线",
+      1,
+      0,
+      48
+    ],
+    [
+      "碎线填充",
+      0,
+      0,
+      0
+    ],
+    [
+      "焊盘负开窗",
+      0,
+      0,
+      0
+    ],
+    [
+      "丝印距焊盘",
+      0,
+      0,
+      2
+    ],
+    [
+      "丝印距孔",
+      0,
+      1,
+      0
+    ],
+    [
+      "丝印线条宽度",
+      0,
+      0,
+      0
+    ],
+    [
+      "不同网络盲埋孔间距",
+      0,
+      0,
+      0
+    ],
+    [
+      "丢失PTH孔",
+      0,
+      0,
+      0
+    ],
+    [
+      "不同层盲埋孔近孔",
+      0,
+      0,
+      0
+    ],
+    [
+      "PTH孔间距",
+      0,
+      0,
+      0
+    ],
+    [
+      "Pth无Pad",
+      0,
+      0,
+      0
+    ],
+    [
+      "短槽检测",
+      0,
+      0,
+      0
+    ],
+    [
+      "测量槽宽",
+      0,
+      0,
+      0
+    ],
+    [
+      "过孔与插件孔的间距",
+      0,
+      0,
+      0
+    ],
+    [
+      "Via无Pad",
+      0,
+      0,
+      0
+    ],
+    [
+      "无连接过孔",
+      0,
+      0,
+      0
+    ]
+  ],
+  "totals": [
+    1,
+    86,
+    341
+  ],
+  "width_red": {
+    "GTL": 0,
+    "GBL": 0
+  },
+  "evidence": "嘉立创在线 PCB DFM 页面，按「全部」35 类逐行转录，保留系统内置规则。非板厂签字文件。",
+  "observations": [
+    "执行时选沉金、黄色、白色。从历史任务重开后工艺选择框恢复为默认，所记数值取自同一已分析文件。",
+    "顶面开窗露线危险 0.02 mm，R2 上端 PWM_A。正极丝印到孔 0.16 mm。",
+    "裸线头 R02.GTL r16.9291 对应天线开路端。"
+  ],
+  "width_warning": {
+    "GTL": 50,
+    "GBL": 34
+  },
+  "readback": "35 PCB categories from the completed task. Verified against the three-run export table.",
+  "bare_end": "R02.GTL r16.9291; RF_FEED at (35.23,7.55) mm, intentional antenna end"
+}
